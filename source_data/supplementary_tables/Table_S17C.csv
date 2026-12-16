@@ -1,0 +1,9 @@
+Marker,Stratifier,Exchange,df,P for heterogeneity
+ApoB,Logging tier,Animal in place of whole plant,2,0.10
+ApoB,Logging tier,Refined or processed in place of whole plant,2,0.97
+ApoB,Third of AI-assisted share,Animal in place of whole plant,2,0.69
+ApoB,Third of AI-assisted share,Refined or processed in place of whole plant,2,0.64
+Fasting insulin,Logging tier,Animal in place of whole plant,2,0.30
+Fasting insulin,Logging tier,Refined or processed in place of whole plant,2,0.15
+Fasting insulin,Third of AI-assisted share,Animal in place of whole plant,2,<0.001
+Fasting insulin,Third of AI-assisted share,Refined or processed in place of whole plant,2,0.09

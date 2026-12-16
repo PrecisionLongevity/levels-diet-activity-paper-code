@@ -1,0 +1,11 @@
+# Pinned versions used for the standalone verification run (Python 3.13)
+numpy==2.4.4
+pandas==3.0.3
+scipy==1.17.1
+statsmodels==0.14.6
+patsy==1.0.2
+duckdb==1.5.2
+pyarrow==24.0.0
+matplotlib==3.10.9
+pillow==12.3.0
+scikit-learn==1.9.0

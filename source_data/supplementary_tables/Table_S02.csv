@@ -1,0 +1,18 @@
+score,source,construction,deviation from published definition,direction
+Plant-based diet index (PDI),Satija 2016,"18 food groups scored 1-5 by cohort quintile; plant foods positive, animal foods reversed",Energy shares instead of FFQ servings; coffee and tea as proportion of logs,Higher = more plant-based
+Healthful plant-based (hPDI),Satija 2016,As PDI; healthy plant foods positive; less-healthy plant and animal foods reversed,As PDI,Higher = more favorable
+Unhealthful plant-based (uPDI),Satija 2016,As PDI; less-healthy plant foods positive; healthy plant and animal foods reversed,As PDI,Higher = less favorable
+Mediterranean (aMED-like),Fung 2005,9 points: at or above cohort median for 7 favorable groups; at or below median red/processed meat; moderate alcohol,MUFA:SFA ratio replaced by plant oils + avocado/olives; alcohol approximated from logs,Higher = more favorable
+"DASH, partial",Fung 2008,Components scored 1-5 by cohort quintile,Sodium missing: 7 of 8 components (range 7-35); servings from logged grams,Higher = more favorable
+"AHEI-2010, partial",Chiuve 2012,Components 0-10 against fixed targets,"Trans fat, PUFA and sodium missing: 8 of 11 components (0-80); long-chain n-3 approximated as fish grams",Higher = more favorable
+"HEI-2020, partial",Shams-White 2023; Krebs-Smith 2018,"Density components per 1,000 kcal","Fatty-acid ratio, sodium and saturated fat missing; added sugar unreliable: 9 of 13 components (0-60)",Higher = more favorable
+Planetary health (PHDI),Cacau 2021,16 components as % of energy (0-150),All 16 computed; vegetable oils include avocado/olives; added sugar is a lower-bound proxy,Higher = more favorable
+Inflammatory index (EDIP),Tabung 2016 (J Nutr),Published weights applied to servings per day,All components mapped; absolute values not comparable with source cohorts,Higher = less favorable
+Hyperinsulinemia index (EDIH),Tabung 2016 (Br J Nutr),Published weights applied to servings per day,As EDIP,Higher = less favorable
+"Low-carb, overall",Halton 2006,"Carbohydrate (reversed), protein and fat %E in 11 strata, 0-10 each (0-30)",Cohort strata,Higher = lower carbohydrate
+"Low-carb, animal",Halton 2006; Fung 2010,Carbohydrate (reversed) + animal protein and animal fat %E,Animal/plant split of each log by food group (91.2% of logs classifiable),"Higher = lower carbohydrate, animal-based"
+"Low-carb, plant",Halton 2006; Fung 2010,Carbohydrate (reversed) + plant protein and plant fat %E,As above,"Higher = lower carbohydrate, plant-based"
+"Low-carb, healthy",Shan 2020,"Low-quality carbohydrate %E (refined grains, sugary drinks, fruit juice, potatoes, sweets/desserts; reversed), plant protein %E and plant fat %E in 11 strata, 0-10 each (0-30)",Unsaturated fat replaced by plant fat %E from food-group split,Higher = more favorable
+"Low-carb, unhealthy",Shan 2020,"High-quality carbohydrate %E (whole grains, fruit, vegetables, legumes; reversed), animal protein %E and animal fat %E in 11 strata, 0-10 each (0-30)",Saturated fat replaced by animal fat %E from food-group split,Higher = less favorable
+Ultra-processed share,Study-defined (not NOVA),"Energy share of fast food, pizza, sweets/desserts, sugary drinks, processed meat and salty snacks",Not a NOVA classification; unvalidated proxy,Higher = less favorable
+Fiber density,Study-defined,"Grams of fiber per 1,000 kcal",-,Higher = more favorable

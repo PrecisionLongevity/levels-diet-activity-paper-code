@@ -1,0 +1,73 @@
+Exposure,1 SD,Outcome,Scale,Estimate per SD (95% CI),n
+Animal in place of refined or processed,12.9 % of energy,Lipoprotein axis,SD,"0.179 (0.130, 0.228)",2641
+Animal in place of refined or processed,12.9 % of energy,Insulin-triglyceride axis,SD,"−0.059 (−0.105, −0.014)",2641
+Animal in place of refined or processed,12.9 % of energy,Glycemic axis,SD,"−0.127 (−0.176, −0.079)",2641
+Animal in place of refined or processed,12.9 % of energy,Inflammatory axis,SD,"0.026 (−0.097, 0.149)",393
+Animal in place of refined or processed,12.9 % of energy,ApoB,% difference,"4.99 (3.59, 6.42)",2641
+Animal in place of refined or processed,12.9 % of energy,LDL-C,% difference,"6.22 (1.66, 10.97)",586
+Animal in place of refined or processed,12.9 % of energy,HDL-C,% difference,"0.08 (−2.63, 2.86)",584
+Animal in place of refined or processed,12.9 % of energy,Triglycerides,% difference,"−2.35 (−4.28, −0.38)",2641
+Animal in place of refined or processed,12.9 % of energy,Fasting insulin,% difference,"−4.02 (−7.06, −0.88)",2641
+Animal in place of refined or processed,12.9 % of energy,CGM mean glucose,% difference,"−2.02 (−2.41, −1.63)",2641
+Animal in place of refined or processed,12.9 % of energy,HbA1c,% difference,"0.07 (−0.20, 0.35)",2641
+Animal in place of refined or processed,12.9 % of energy,hsCRP,% difference,"3.36 (−8.85, 17.20)",426
+Animal in place of whole plant,12.9 % of energy,Lipoprotein axis,SD,"0.255 (0.205, 0.304)",2641
+Animal in place of whole plant,12.9 % of energy,Insulin-triglyceride axis,SD,"0.170 (0.124, 0.215)",2641
+Animal in place of whole plant,12.9 % of energy,Glycemic axis,SD,"0.111 (0.062, 0.160)",2641
+Animal in place of whole plant,12.9 % of energy,Inflammatory axis,SD,"0.288 (0.170, 0.406)",393
+Animal in place of whole plant,12.9 % of energy,ApoB,% difference,"7.16 (5.73, 8.61)",2641
+Animal in place of whole plant,12.9 % of energy,LDL-C,% difference,"6.88 (2.80, 11.12)",586
+Animal in place of whole plant,12.9 % of energy,HDL-C,% difference,"0.78 (−1.50, 3.11)",584
+Animal in place of whole plant,12.9 % of energy,Triglycerides,% difference,"5.65 (3.64, 7.70)",2641
+Animal in place of whole plant,12.9 % of energy,Fasting insulin,% difference,"12.96 (9.32, 16.72)",2641
+Animal in place of whole plant,12.9 % of energy,CGM mean glucose,% difference,"1.10 (0.69, 1.50)",2641
+Animal in place of whole plant,12.9 % of energy,HbA1c,% difference,"0.22 (−0.07, 0.50)",2641
+Animal in place of whole plant,12.9 % of energy,hsCRP,% difference,"37.96 (22.52, 55.35)",426
+Refined or processed in place of whole plant,11.67 % of energy,Lipoprotein axis,SD,"0.069 (0.024, 0.113)",2641
+Refined or processed in place of whole plant,11.67 % of energy,Insulin-triglyceride axis,SD,"0.207 (0.165, 0.249)",2641
+Refined or processed in place of whole plant,11.67 % of energy,Glycemic axis,SD,"0.215 (0.172, 0.259)",2641
+Refined or processed in place of whole plant,11.67 % of energy,Inflammatory axis,SD,"0.237 (0.117, 0.357)",393
+Refined or processed in place of whole plant,11.67 % of energy,ApoB,% difference,"1.86 (0.63, 3.11)",2641
+Refined or processed in place of whole plant,11.67 % of energy,LDL-C,% difference,"0.56 (−3.07, 4.34)",586
+Refined or processed in place of whole plant,11.67 % of energy,HDL-C,% difference,"0.64 (−1.79, 3.13)",584
+Refined or processed in place of whole plant,11.67 % of energy,Triglycerides,% difference,"7.38 (5.40, 9.40)",2641
+Refined or processed in place of whole plant,11.67 % of energy,Fasting insulin,% difference,"15.88 (12.59, 19.28)",2641
+Refined or processed in place of whole plant,11.67 % of energy,CGM mean glucose,% difference,"2.87 (2.49, 3.26)",2641
+Refined or processed in place of whole plant,11.67 % of energy,HbA1c,% difference,"0.13 (−0.13, 0.39)",2641
+Refined or processed in place of whole plant,11.67 % of energy,hsCRP,% difference,"29.86 (14.53, 47.24)",426
+Whole plant in place of refined or processed,11.77 % of energy,Lipoprotein axis,SD,"−0.069 (−0.114, −0.024)",2641
+Whole plant in place of refined or processed,11.77 % of energy,Insulin-triglyceride axis,SD,"−0.209 (−0.251, −0.167)",2641
+Whole plant in place of refined or processed,11.77 % of energy,Glycemic axis,SD,"−0.217 (−0.261, −0.173)",2641
+Whole plant in place of refined or processed,11.77 % of energy,Inflammatory axis,SD,"−0.239 (−0.360, −0.118)",393
+Whole plant in place of refined or processed,11.77 % of energy,ApoB,% difference,"−1.85 (−3.05, −0.63)",2641
+Whole plant in place of refined or processed,11.77 % of energy,LDL-C,% difference,"−0.57 (−4.19, 3.20)",586
+Whole plant in place of refined or processed,11.77 % of energy,HDL-C,% difference,"−0.64 (−3.06, 1.84)",584
+Whole plant in place of refined or processed,11.77 % of energy,Triglycerides,% difference,"−6.94 (−8.67, −5.17)",2641
+Whole plant in place of refined or processed,11.77 % of energy,Fasting insulin,% difference,"−13.82 (−16.29, −11.27)",2641
+Whole plant in place of refined or processed,11.77 % of energy,CGM mean glucose,% difference,"−2.82 (−3.18, −2.45)",2641
+Whole plant in place of refined or processed,11.77 % of energy,HbA1c,% difference,"−0.13 (−0.39, 0.13)",2641
+Whole plant in place of refined or processed,11.77 % of energy,hsCRP,% difference,"−23.17 (−32.32, −12.79)",426
+Exercise days,2.01 exercise days/wk,Lipoprotein axis,SD,"−0.032 (−0.075, 0.012)",2641
+Exercise days,2.01 exercise days/wk,Insulin-triglyceride axis,SD,"−0.125 (−0.167, −0.083)",2641
+Exercise days,2.01 exercise days/wk,Glycemic axis,SD,"−0.120 (−0.162, −0.077)",2641
+Exercise days,2.01 exercise days/wk,Inflammatory axis,SD,"−0.100 (−0.214, 0.015)",393
+Exercise days,2.01 exercise days/wk,ApoB,% difference,"−0.93 (−2.10, 0.26)",2641
+Exercise days,2.01 exercise days/wk,LDL-C,% difference,"1.39 (−2.10, 5.00)",586
+Exercise days,2.01 exercise days/wk,HDL-C,% difference,"3.52 (1.29, 5.80)",584
+Exercise days,2.01 exercise days/wk,Triglycerides,% difference,"−3.64 (−5.41, −1.83)",2641
+Exercise days,2.01 exercise days/wk,Fasting insulin,% difference,"−8.43 (−11.06, −5.72)",2641
+Exercise days,2.01 exercise days/wk,CGM mean glucose,% difference,"−1.24 (−1.58, −0.89)",2641
+Exercise days,2.01 exercise days/wk,HbA1c,% difference,"−0.27 (−0.52, −0.02)",2641
+Exercise days,2.01 exercise days/wk,hsCRP,% difference,"−11.67 (−21.28, −0.88)",426
+Daily steps,"3,154.65 steps/d",Lipoprotein axis,SD,"−0.069 (−0.112, −0.025)",2641
+Daily steps,"3,154.65 steps/d",Insulin-triglyceride axis,SD,"−0.170 (−0.213, −0.127)",2641
+Daily steps,"3,154.65 steps/d",Glycemic axis,SD,"0.019 (−0.021, 0.059)",2641
+Daily steps,"3,154.65 steps/d",Inflammatory axis,SD,"−0.152 (−0.254, −0.050)",393
+Daily steps,"3,154.65 steps/d",ApoB,% difference,"−1.80 (−2.99, −0.59)",2641
+Daily steps,"3,154.65 steps/d",LDL-C,% difference,"−1.35 (−4.32, 1.71)",586
+Daily steps,"3,154.65 steps/d",HDL-C,% difference,"3.22 (0.92, 5.57)",584
+Daily steps,"3,154.65 steps/d",Triglycerides,% difference,"−6.14 (−7.97, −4.27)",2641
+Daily steps,"3,154.65 steps/d",Fasting insulin,% difference,"−9.01 (−11.58, −6.36)",2641
+Daily steps,"3,154.65 steps/d",CGM mean glucose,% difference,"−0.01 (−0.35, 0.33)",2641
+Daily steps,"3,154.65 steps/d",HbA1c,% difference,"0.12 (−0.12, 0.36)",2641
+Daily steps,"3,154.65 steps/d",hsCRP,% difference,"−12.99 (−21.60, −3.44)",426

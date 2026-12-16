@@ -1,0 +1,16 @@
+stratifier,level,animal_pctE_median,whole_plant_pctE_median,refined_pctE_median,n,pct_of_sample
+logging tier,high,33.2,28.3,20.6,632,
+logging tier,low,38.1,21.4,24.1,1239,
+logging tier,medium,35.4,23.3,24.5,770,
+AI-assisted share third,low AI,35,23.6,21.5,881,
+AI-assisted share third,mid AI,36.3,23.9,23.3,880,
+AI-assisted share third,high AI,36.5,23.2,25.1,880,
+logged days third,fewest days,35.4,22,25.8,928,
+logged days third,mid,36.1,23.4,24.4,833,
+logged days third,most days,36.4,25.8,20.6,880,
+logged energy third,lowest kcal,38,22.7,23,881,
+logged energy third,mid,36,23.5,24.4,880,
+logged energy third,highest kcal,34,25,22.6,880,
+threshold,animal >=50% of three-category energy,,,,736,27.9
+threshold,animal >=50% of total logged energy,,,,389,14.7
+threshold,animal >=40% of total logged energy,,,,981,37.1

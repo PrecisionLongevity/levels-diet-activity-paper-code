@@ -1,0 +1,8 @@
+category,nhanes_weighted_mean_pctE,nhanes_sd_pctE
+Whole plant foods,12.289712695752428,11.816238174099947
+Refined or processed foods,59.30785697687949,18.31548248131358
+Animal foods,19.99191651771611,12.033715443940242
+Other foods,8.41051380965197,9.832909291263515
+"NHANES adults with animal share at or above 36.9% of energy (cohort mean), weighted %",8.69714706169719,
+"NHANES adults with whole plant share at or above 25.0% of energy (cohort mean), weighted %",13.695461887965878,
+"NHANES adults with refined share at or below 24.3% of energy (cohort mean), weighted %",3.8716067981653466,

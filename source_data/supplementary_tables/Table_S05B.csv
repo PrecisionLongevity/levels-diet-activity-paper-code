@@ -1,0 +1,11 @@
+outcome,model,df_added,n,dR2_insample,dR2_adj,dR2_cv10x10,dR2_cv10x10_sd
+ApoB,Primary food-share substitution model (4 terms),4,2641,4.4497,4.3272,4.1847,0.0883
+ApoB,"Best single score: Low-carb, animal",1,2641,2.9183,2.8947,2.8719,0.0253
+Fasting insulin,Primary food-share substitution model (4 terms),4,2641,3.6054,3.4923,3.352,0.0984
+Fasting insulin,Best single score: Healthful plant-based (hPDI),1,2641,3.6217,3.6048,3.5769,0.0412
+CGM mean glucose,Primary food-share substitution model (4 terms),4,2641,9.3782,9.2953,9.1698,0.0847
+CGM mean glucose,"Best single score: Low-carb, healthy",1,2641,5.9161,5.909,5.8782,0.0435
+hsCRP,Primary food-share substitution model (4 terms),4,426,6.531,5.903,5.1143,0.3959
+hsCRP,Best single score: Mediterranean,1,426,5.3932,5.3348,5.2324,0.349
+HDL-C,Primary food-share substitution model (4 terms),4,584,0.2274,-0.3201,-1.2633,0.1756
+HDL-C,Best single score: Unhealthful plant-based (uPDI),1,584,0.487,0.3595,0.2076,0.1803

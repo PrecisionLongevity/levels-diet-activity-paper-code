@@ -1,0 +1,217 @@
+score,zcol,outcome,est,lo,hi,p,dR2,n,q
+Mediterranean,z_med_score,ApoB,-2.3717,-3.3962,-1.3363,8.22e-06,0.7244,2641,2.38e-05
+Mediterranean,z_med_score,LDL-C,-2.8534,-5.941,0.3356,0.079,0.5554,586,0.1168
+Mediterranean,z_med_score,HDL-C,1.779,-0.181,3.7774,0.0755,0.4107,584,0.1128
+Mediterranean,z_med_score,Triglycerides,-5.6155,-7.0546,-4.1542,1.68e-13,1.7378,2641,1.27e-12
+Mediterranean,z_med_score,Fasting insulin,-9.0778,-11.3745,-6.7216,3.09e-13,1.819,2641,2.18e-12
+Mediterranean,z_med_score,CGM mean glucose,-1.0147,-1.3241,-0.7043,1.71e-10,1.421,2641,8.04e-10
+Mediterranean,z_med_score,HbA1c,-0.0681,-0.2824,0.1466,0.5338,0.0128,2641,0.6
+Mediterranean,z_med_score,hsCRP,-22.9551,-30.4792,-14.6167,6.56e-07,5.3932,426,2.13e-06
+Mediterranean,z_med_score,"Axis: Lipoprotein (ApoB, LDL-C)",-0.0891,-0.128,-0.0502,7.06e-06,0.7466,2641,1.45e-05
+Mediterranean,z_med_score,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.1574,-0.1937,-0.1211,2.02e-17,2.3026,2641,2.75e-16
+Mediterranean,z_med_score,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.0838,-0.121,-0.0465,1.05e-05,0.6645,2641,2.11e-05
+Mediterranean,z_med_score,Axis: Inflammatory (hsCRP),-0.2383,-0.3389,-0.1378,3.39e-06,5.1301,393,7.43e-06
+AHEI-2010,z_ahei2010_partial_srv,ApoB,-3.0797,-4.1217,-2.0263,1.41e-08,1.2406,2641,5.31e-08
+AHEI-2010,z_ahei2010_partial_srv,LDL-C,-2.3664,-5.5223,0.8949,0.1531,0.384,586,0.2042
+AHEI-2010,z_ahei2010_partial_srv,HDL-C,2.1788,0.2952,4.0978,0.0232,0.6204,584,0.0404
+AHEI-2010,z_ahei2010_partial_srv,Triglycerides,-4.5257,-6.0248,-3.0027,9.72e-09,1.1253,2641,3.89e-08
+AHEI-2010,z_ahei2010_partial_srv,Fasting insulin,-9.2064,-11.535,-6.8164,3.20e-13,1.8891,2641,2.18e-12
+AHEI-2010,z_ahei2010_partial_srv,CGM mean glucose,-0.7148,-1.0265,-0.4021,7.77e-06,0.7089,2641,2.30e-05
+AHEI-2010,z_ahei2010_partial_srv,HbA1c,-0.2708,-0.4837,-0.0574,0.0129,0.2036,2641,0.0241
+AHEI-2010,z_ahei2010_partial_srv,hsCRP,-18.0279,-25.6091,-9.674,5.95e-05,3.2648,426,1.59e-04
+AHEI-2010,z_ahei2010_partial_srv,"Axis: Lipoprotein (ApoB, LDL-C)",-0.1184,-0.1583,-0.0785,5.83e-09,1.3279,2641,1.80e-08
+AHEI-2010,z_ahei2010_partial_srv,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.1483,-0.1852,-0.1113,3.56e-15,2.0595,2641,2.42e-14
+AHEI-2010,z_ahei2010_partial_srv,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.0784,-0.1157,-0.0411,3.83e-05,0.5867,2641,6.86e-05
+AHEI-2010,z_ahei2010_partial_srv,Axis: Inflammatory (hsCRP),-0.1766,-0.2747,-0.0784,4.23e-04,2.7968,393,7.02e-04
+HEI-2020,z_hei2020_partial_srv,ApoB,-1.7008,-2.7689,-0.6209,0.0021,0.3882,2641,0.0047
+HEI-2020,z_hei2020_partial_srv,LDL-C,-0.5898,-3.9309,2.8676,0.7345,0.0247,586,0.7928
+HEI-2020,z_hei2020_partial_srv,HDL-C,0.8917,-1.0225,2.843,0.3637,0.1099,584,0.4301
+HEI-2020,z_hei2020_partial_srv,Triglycerides,-1.4299,-2.9463,0.1102,0.0687,0.1132,2641,0.1037
+HEI-2020,z_hei2020_partial_srv,Fasting insulin,-1.7832,-4.3135,0.8139,0.1766,0.0682,2641,0.2332
+HEI-2020,z_hei2020_partial_srv,CGM mean glucose,0.1974,-0.1104,0.5061,0.209,0.0557,2641,0.2707
+HEI-2020,z_hei2020_partial_srv,HbA1c,-0.1084,-0.3178,0.1015,0.3111,0.0339,2641,0.3745
+HEI-2020,z_hei2020_partial_srv,hsCRP,-8.1071,-15.6252,0.0809,0.0522,0.5867,426,0.0807
+HEI-2020,z_hei2020_partial_srv,"Axis: Lipoprotein (ApoB, LDL-C)",-0.0617,-0.1019,-0.0216,0.0026,0.3756,2641,0.0038
+HEI-2020,z_hei2020_partial_srv,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.038,-0.075,-0.0011,0.0434,0.1412,2641,0.0527
+HEI-2020,z_hei2020_partial_srv,"Axis: Glycemic (CGM, HbA1c, FPG)",0.003,-0.0343,0.0403,0.8756,8.82e-04,2641,0.8756
+HEI-2020,z_hei2020_partial_srv,Axis: Inflammatory (hsCRP),-0.0737,-0.1591,0.0118,0.0911,0.506,393,0.0983
+DASH,z_dash7_partial_srv,ApoB,-3.0468,-4.0708,-2.0119,1.12e-08,1.1639,2641,4.35e-08
+DASH,z_dash7_partial_srv,LDL-C,-2.5498,-5.7687,0.779,0.1318,0.4255,586,0.1829
+DASH,z_dash7_partial_srv,HDL-C,0.5,-1.5444,2.5869,0.6343,0.0316,584,0.7014
+DASH,z_dash7_partial_srv,Triglycerides,-5.2889,-6.8176,-3.7352,5.94e-11,1.4854,2641,3.11e-10
+DASH,z_dash7_partial_srv,Fasting insulin,-9.7602,-12.0689,-7.3909,8.07e-15,2.0482,2641,7.84e-14
+DASH,z_dash7_partial_srv,CGM mean glucose,-1.0644,-1.3758,-0.752,2.88e-11,1.5126,2641,1.56e-10
+DASH,z_dash7_partial_srv,HbA1c,-0.1254,-0.3435,0.0933,0.2609,0.0418,2641,0.3281
+DASH,z_dash7_partial_srv,hsCRP,-16.3175,-24.6034,-7.1209,8.12e-04,2.4251,426,0.0019
+DASH,z_dash7_partial_srv,"Axis: Lipoprotein (ApoB, LDL-C)",-0.116,-0.1549,-0.077,5.29e-09,1.2215,2641,1.71e-08
+DASH,z_dash7_partial_srv,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.1596,-0.1971,-0.1221,7.20e-17,2.288,2641,8.16e-16
+DASH,z_dash7_partial_srv,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.0939,-0.1321,-0.0558,1.38e-06,0.8079,2641,3.12e-06
+DASH,z_dash7_partial_srv,Axis: Inflammatory (hsCRP),-0.1565,-0.2604,-0.0526,0.0032,2.1088,393,0.0044
+Planetary health (PHDI),z_phdi_es,ApoB,-3.697,-4.7302,-2.6526,7.65e-12,1.826,2641,4.34e-11
+Planetary health (PHDI),z_phdi_es,LDL-C,-3.5782,-6.2448,-0.8357,0.0109,1.0404,586,0.0213
+Planetary health (PHDI),z_phdi_es,HDL-C,0.3155,-1.4333,2.0953,0.7255,0.0155,584,0.7928
+Planetary health (PHDI),z_phdi_es,Triglycerides,-2.8911,-4.3825,-1.3764,2.03e-04,0.4582,2641,5.12e-04
+Planetary health (PHDI),z_phdi_es,Fasting insulin,-6.7285,-9.0432,-4.3549,5.55e-08,0.9972,2641,1.90e-07
+Planetary health (PHDI),z_phdi_es,CGM mean glucose,-0.7403,-1.0518,-0.4278,3.60e-06,0.7719,2641,1.11e-05
+Planetary health (PHDI),z_phdi_es,HbA1c,-0.0806,-0.292,0.1313,0.4557,0.0183,2641,0.5208
+Planetary health (PHDI),z_phdi_es,hsCRP,-13.5192,-21.2664,-5.0097,0.0024,2.0349,426,0.0053
+Planetary health (PHDI),z_phdi_es,"Axis: Lipoprotein (ApoB, LDL-C)",-0.1401,-0.1794,-0.1008,2.83e-12,1.8861,2641,1.13e-11
+Planetary health (PHDI),z_phdi_es,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.0951,-0.1306,-0.0596,1.47e-07,0.8603,2641,4.01e-07
+Planetary health (PHDI),z_phdi_es,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.0651,-0.1022,-0.0281,5.64e-04,0.4113,2641,9.13e-04
+Planetary health (PHDI),z_phdi_es,Axis: Inflammatory (hsCRP),-0.1219,-0.216,-0.0277,0.0112,1.5689,393,0.0147
+Plant-based (PDI),z_pdi,ApoB,-4.1555,-5.2097,-3.0896,5.42e-14,2.3182,2641,4.61e-13
+Plant-based (PDI),z_pdi,LDL-C,-3.0959,-6.5437,0.4791,0.0889,0.6005,586,0.13
+Plant-based (PDI),z_pdi,HDL-C,-0.1114,-2.153,1.9728,0.9157,0.0015,584,0.9225
+Plant-based (PDI),z_pdi,Triglycerides,-1.1735,-2.6966,0.3734,0.1363,0.0742,2641,0.185
+Plant-based (PDI),z_pdi,Fasting insulin,-2.5515,-5.0173,-0.0217,0.0481,0.1373,2641,0.0769
+Plant-based (PDI),z_pdi,CGM mean glucose,0.4295,0.1062,0.7538,0.0092,0.2568,2641,0.0186
+Plant-based (PDI),z_pdi,HbA1c,-0.2811,-0.4989,-0.0627,0.0117,0.2227,2641,0.0222
+Plant-based (PDI),z_pdi,hsCRP,-12.3571,-20.7417,-3.0855,0.0101,1.2413,426,0.0203
+Plant-based (PDI),z_pdi,"Axis: Lipoprotein (ApoB, LDL-C)",-0.1558,-0.1966,-0.1151,6.56e-14,2.3355,2641,3.18e-13
+Plant-based (PDI),z_pdi,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.0401,-0.0767,-0.0035,0.0316,0.1531,2641,0.0405
+Plant-based (PDI),z_pdi,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.0059,-0.0453,0.0335,0.7681,0.0034,2641,0.7795
+Plant-based (PDI),z_pdi,Axis: Inflammatory (hsCRP),-0.1027,-0.2044,-9.23e-04,0.048,0.8235,393,0.0572
+Healthful plant-based (hPDI),z_hpdi,ApoB,-2.4721,-3.5292,-1.4035,6.73e-06,0.765,2641,2.04e-05
+Healthful plant-based (hPDI),z_hpdi,LDL-C,-1.5737,-4.6831,1.6372,0.3328,0.1752,586,0.3971
+Healthful plant-based (hPDI),z_hpdi,HDL-C,0.32,-1.565,2.2412,0.7413,0.0141,584,0.7938
+Healthful plant-based (hPDI),z_hpdi,Triglycerides,-5.7152,-7.1764,-4.2309,1.53e-13,1.7496,2641,1.22e-12
+Healthful plant-based (hPDI),z_hpdi,Fasting insulin,-12.74,-14.9145,-10.5099,3.52e-26,3.6217,2641,9.59e-25
+Healthful plant-based (hPDI),z_hpdi,CGM mean glucose,-1.9593,-2.2634,-1.6543,8.85e-36,5.1935,2641,4.01e-34
+Healthful plant-based (hPDI),z_hpdi,HbA1c,-0.0863,-0.3044,0.1322,0.4384,0.0199,2641,0.5091
+Healthful plant-based (hPDI),z_hpdi,hsCRP,-16.8175,-25.2056,-7.4887,6.86e-04,2.8406,426,0.0017
+Healthful plant-based (hPDI),z_hpdi,"Axis: Lipoprotein (ApoB, LDL-C)",-0.0943,-0.1341,-0.0544,3.53e-06,0.8109,2641,7.50e-06
+Healthful plant-based (hPDI),z_hpdi,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.1882,-0.2245,-0.1518,3.70e-24,3.1944,2641,2.51e-22
+Healthful plant-based (hPDI),z_hpdi,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.1519,-0.1891,-0.1147,1.23e-15,2.1209,2641,9.31e-15
+Healthful plant-based (hPDI),z_hpdi,Axis: Inflammatory (hsCRP),-0.1601,-0.2633,-0.0569,0.0024,2.4856,393,0.0035
+Unhealthful plant-based (uPDI),z_updi,ApoB,-1.0497,-2.0903,0.002,0.0504,0.1416,2641,0.0798
+Unhealthful plant-based (uPDI),z_updi,LDL-C,-1.7727,-4.8162,1.3681,0.2654,0.2303,586,0.3281
+Unhealthful plant-based (uPDI),z_updi,HDL-C,-1.826,-3.6316,0.0134,0.0517,0.487,584,0.0807
+Unhealthful plant-based (uPDI),z_updi,Triglycerides,4.7947,3.1747,6.4401,3.82e-09,1.1539,2641,1.62e-08
+Unhealthful plant-based (uPDI),z_updi,Fasting insulin,8.7396,6.1641,11.3776,7.34e-12,1.4258,2641,4.34e-11
+Unhealthful plant-based (uPDI),z_updi,CGM mean glucose,1.5719,1.2612,1.8836,1.92e-23,3.3604,2641,4.35e-22
+Unhealthful plant-based (uPDI),z_updi,HbA1c,-0.1648,-0.3684,0.0393,0.1134,0.0756,2641,0.1623
+Unhealthful plant-based (uPDI),z_updi,hsCRP,17.0333,5.3847,29.9694,0.0033,2.1239,426,0.0071
+Unhealthful plant-based (uPDI),z_updi,"Axis: Lipoprotein (ApoB, LDL-C)",-0.0387,-0.0773,-1.80e-04,0.0489,0.1425,2641,0.0574
+Unhealthful plant-based (uPDI),z_updi,"Axis: Insulin-TG (insulin, TG, low HDL)",0.1321,0.097,0.1672,1.51e-13,1.6399,2641,6.87e-13
+Unhealthful plant-based (uPDI),z_updi,"Axis: Glycemic (CGM, HbA1c, FPG)",0.0903,0.0543,0.1263,8.89e-07,0.7804,2641,2.09e-06
+Unhealthful plant-based (uPDI),z_updi,Axis: Inflammatory (hsCRP),0.1449,0.0444,0.2455,0.0047,2.1016,393,0.0064
+"Low-carb, overall",z_lcd_overall,ApoB,3.8607,2.7635,4.9696,2.73e-12,1.8694,2641,1.69e-11
+"Low-carb, overall",z_lcd_overall,LDL-C,2.6578,-0.6504,6.0762,0.1165,0.4583,586,0.1634
+"Low-carb, overall",z_lcd_overall,HDL-C,0.6183,-1.3057,2.5797,0.5315,0.0504,584,0.6
+"Low-carb, overall",z_lcd_overall,Triglycerides,-1.8777,-3.4083,-0.3229,0.0181,0.1937,2641,0.032
+"Low-carb, overall",z_lcd_overall,Fasting insulin,-1.8973,-4.3404,0.6081,0.1365,0.0764,2641,0.185
+"Low-carb, overall",z_lcd_overall,CGM mean glucose,-1.6865,-1.9948,-1.3773,2.53e-26,4.0949,2641,8.62e-25
+"Low-carb, overall",z_lcd_overall,HbA1c,0.1241,-0.0859,0.3344,0.2469,0.0438,2641,0.3139
+"Low-carb, overall",z_lcd_overall,hsCRP,6.6539,-3.9559,18.4357,0.2282,0.3289,426,0.2928
+"Low-carb, overall",z_lcd_overall,"Axis: Lipoprotein (ApoB, LDL-C)",0.1389,0.1,0.1779,2.83e-12,1.8794,2641,1.13e-11
+"Low-carb, overall",z_lcd_overall,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.0376,-0.0736,-0.0017,0.0403,0.1363,2641,0.0508
+"Low-carb, overall",z_lcd_overall,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.0975,-0.135,-0.0599,3.67e-07,0.9322,2641,9.25e-07
+"Low-carb, overall",z_lcd_overall,Axis: Inflammatory (hsCRP),0.0422,-0.0609,0.1453,0.4223,0.1584,393,0.4351
+"Low-carb, animal",z_lcd_animal,ApoB,4.8703,3.778,5.974,5.47e-19,2.9183,2641,9.29e-18
+"Low-carb, animal",z_lcd_animal,LDL-C,4.3609,0.9839,7.8508,0.011,1.1912,586,0.0213
+"Low-carb, animal",z_lcd_animal,HDL-C,0.9717,-0.8931,2.8716,0.3093,0.1215,584,0.3745
+"Low-carb, animal",z_lcd_animal,Triglycerides,0.2577,-1.3148,1.8554,0.7496,0.0035,2641,0.7965
+"Low-carb, animal",z_lcd_animal,Fasting insulin,2.7216,0.1564,5.3525,0.0374,0.1486,2641,0.0628
+"Low-carb, animal",z_lcd_animal,CGM mean glucose,-0.9232,-1.2337,-0.6118,6.97e-09,1.2062,2641,2.87e-08
+"Low-carb, animal",z_lcd_animal,HbA1c,0.1601,-0.0511,0.3717,0.1374,0.0721,2641,0.185
+"Low-carb, animal",z_lcd_animal,hsCRP,13.2175,2.3102,25.2877,0.0163,1.2328,426,0.0292
+"Low-carb, animal",z_lcd_animal,"Axis: Lipoprotein (ApoB, LDL-C)",0.1753,0.137,0.2137,3.25e-19,2.9636,2641,1.11e-17
+"Low-carb, animal",z_lcd_animal,"Axis: Insulin-TG (insulin, TG, low HDL)",0.027,-0.0093,0.0633,0.1444,0.0696,2641,0.1534
+"Low-carb, animal",z_lcd_animal,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.0374,-0.0749,1.84e-04,0.0511,0.1358,2641,0.058
+"Low-carb, animal",z_lcd_animal,Axis: Inflammatory (hsCRP),0.0919,-0.0093,0.193,0.075,0.7483,393,0.0823
+"Low-carb, plant",z_lcd_plant,ApoB,-1.0894,-2.1564,-0.0108,0.0478,0.1511,2641,0.0769
+"Low-carb, plant",z_lcd_plant,LDL-C,-0.4957,-3.6902,2.8046,0.7653,0.0177,586,0.8068
+"Low-carb, plant",z_lcd_plant,HDL-C,0.3661,-1.7102,2.4864,0.7319,0.0191,584,0.7928
+"Low-carb, plant",z_lcd_plant,Triglycerides,-4.7183,-6.204,-3.209,1.66e-09,1.2173,2641,7.30e-09
+"Low-carb, plant",z_lcd_plant,Fasting insulin,-9.324,-11.5719,-7.0189,2.14e-14,1.9271,2641,1.94e-13
+"Low-carb, plant",z_lcd_plant,CGM mean glucose,-1.9826,-2.2767,-1.6876,5.48e-39,5.4866,2641,3.73e-37
+"Low-carb, plant",z_lcd_plant,HbA1c,-0.0152,-0.221,0.191,0.8848,6.38e-04,2641,0.9116
+"Low-carb, plant",z_lcd_plant,hsCRP,-10.7066,-19.2705,-1.2342,0.0277,1.0757,426,0.0471
+"Low-carb, plant",z_lcd_plant,"Axis: Lipoprotein (ApoB, LDL-C)",-0.041,-0.0806,-0.0014,0.0425,0.158,2641,0.0526
+"Low-carb, plant",z_lcd_plant,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.1414,-0.1772,-0.1055,1.13e-14,1.8597,2641,6.43e-14
+"Low-carb, plant",z_lcd_plant,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.1428,-0.1786,-0.107,5.47e-15,1.9338,2641,3.38e-14
+"Low-carb, plant",z_lcd_plant,Axis: Inflammatory (hsCRP),-0.0926,-0.1889,0.0038,0.0597,0.8356,393,0.0665
+"Low-carb, healthy",z_lcd_healthy,ApoB,-2.2583,-3.3164,-1.1887,3.90e-05,0.638,2641,1.06e-04
+"Low-carb, healthy",z_lcd_healthy,LDL-C,-1.882,-5.1073,1.4531,0.2653,0.2425,586,0.3281
+"Low-carb, healthy",z_lcd_healthy,HDL-C,-0.0374,-2.0606,2.0276,0.9714,1.87e-04,584,0.9714
+"Low-carb, healthy",z_lcd_healthy,Triglycerides,-5.1262,-6.6244,-3.6039,9.22e-11,1.4011,2641,4.48e-10
+"Low-carb, healthy",z_lcd_healthy,Fasting insulin,-11.545,-13.7665,-9.2662,3.30e-21,2.9395,2641,6.41e-20
+"Low-carb, healthy",z_lcd_healthy,CGM mean glucose,-2.0881,-2.3895,-1.7858,4.94e-41,5.9161,2641,6.72e-39
+"Low-carb, healthy",z_lcd_healthy,HbA1c,-0.0576,-0.2717,0.1569,0.5984,0.0089,2641,0.6671
+"Low-carb, healthy",z_lcd_healthy,hsCRP,-16.264,-24.4695,-7.1671,7.43e-04,2.571,426,0.0017
+"Low-carb, healthy",z_lcd_healthy,"Axis: Lipoprotein (ApoB, LDL-C)",-0.0857,-0.1255,-0.0459,2.45e-05,0.6714,2641,4.63e-05
+"Low-carb, healthy",z_lcd_healthy,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.1664,-0.203,-0.1298,5.33e-19,2.5014,2641,1.21e-17
+"Low-carb, healthy",z_lcd_healthy,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.1574,-0.1945,-0.1203,8.44e-17,2.2816,2641,8.19e-16
+"Low-carb, healthy",z_lcd_healthy,Axis: Inflammatory (hsCRP),-0.1513,-0.2508,-0.0517,0.0029,2.1491,393,0.0041
+"Low-carb, unhealthy",z_lcd_unhealthy,ApoB,4.6232,3.5341,5.7237,2.55e-17,2.5894,2641,3.86e-16
+"Low-carb, unhealthy",z_lcd_unhealthy,LDL-C,3.7087,0.4404,7.0835,0.0258,0.8502,586,0.0445
+"Low-carb, unhealthy",z_lcd_unhealthy,HDL-C,0.2124,-1.7043,2.1664,0.8295,0.0057,584,0.8678
+"Low-carb, unhealthy",z_lcd_unhealthy,Triglycerides,2.9164,1.2992,4.5594,3.75e-04,0.4335,2641,9.26e-04
+"Low-carb, unhealthy",z_lcd_unhealthy,Fasting insulin,7.5359,4.8222,10.32,2.53e-08,1.0689,2641,9.05e-08
+"Low-carb, unhealthy",z_lcd_unhealthy,CGM mean glucose,0.02,-0.2973,0.3383,0.9017,5.52e-04,2641,0.9152
+"Low-carb, unhealthy",z_lcd_unhealthy,HbA1c,0.1435,-0.0734,0.3609,0.1948,0.057,2641,0.2548
+"Low-carb, unhealthy",z_lcd_unhealthy,hsCRP,22.4082,10.6979,35.3574,8.12e-05,3.1781,426,2.08e-04
+"Low-carb, unhealthy",z_lcd_unhealthy,"Axis: Lipoprotein (ApoB, LDL-C)",0.1675,0.1292,0.2058,1.03e-17,2.657,2641,1.75e-16
+"Low-carb, unhealthy",z_lcd_unhealthy,"Axis: Insulin-TG (insulin, TG, low HDL)",0.0994,0.0626,0.1362,1.20e-07,0.9255,2641,3.39e-07
+"Low-carb, unhealthy",z_lcd_unhealthy,"Axis: Glycemic (CGM, HbA1c, FPG)",0.0243,-0.0142,0.0628,0.2154,0.0565,2641,0.2253
+"Low-carb, unhealthy",z_lcd_unhealthy,Axis: Inflammatory (hsCRP),0.1711,0.071,0.2713,8.10e-04,2.5304,393,0.0013
+Ultra-processed share,z_upf_energy_share,ApoB,1.5549,0.4515,2.6705,0.0056,0.2903,2641,0.0118
+Ultra-processed share,z_upf_energy_share,LDL-C,1.2023,-1.717,4.2084,0.4235,0.1055,586,0.4966
+Ultra-processed share,z_upf_energy_share,HDL-C,-0.1185,-1.9598,1.7573,0.9006,0.0021,584,0.9152
+Ultra-processed share,z_upf_energy_share,Triglycerides,3.3765,1.7012,5.0794,6.79e-05,0.5564,2641,1.78e-04
+Ultra-processed share,z_upf_energy_share,Fasting insulin,7.7231,4.8695,10.6543,5.60e-08,1.078,2641,1.90e-07
+Ultra-processed share,z_upf_energy_share,CGM mean glucose,1.4448,1.1035,1.7873,7.33e-17,2.7262,2641,9.06e-16
+Ultra-processed share,z_upf_energy_share,HbA1c,0.119,-0.0929,0.3313,0.2713,0.0377,2641,0.3324
+Ultra-processed share,z_upf_energy_share,hsCRP,10.9231,0.4931,22.4357,0.0396,0.9286,426,0.0657
+Ultra-processed share,z_upf_energy_share,"Axis: Lipoprotein (ApoB, LDL-C)",0.0614,0.0218,0.101,0.0024,0.3434,2641,0.0035
+Ultra-processed share,z_upf_energy_share,"Axis: Insulin-TG (insulin, TG, low HDL)",0.1005,0.0616,0.1393,3.95e-07,0.9097,2641,9.59e-07
+Ultra-processed share,z_upf_energy_share,"Axis: Glycemic (CGM, HbA1c, FPG)",0.1138,0.0753,0.1523,6.78e-09,1.1899,2641,2.00e-08
+Ultra-processed share,z_upf_energy_share,Axis: Inflammatory (hsCRP),0.0963,-3.51e-04,0.1929,0.0508,0.9277,393,0.058
+Inflammatory index (EDIP),z_edip_srv,ApoB,2.3147,1.23,3.411,2.58e-05,0.6678,2641,7.30e-05
+Inflammatory index (EDIP),z_edip_srv,LDL-C,2.8183,-0.135,5.8588,0.0616,0.6801,586,0.0941
+Inflammatory index (EDIP),z_edip_srv,HDL-C,-0.7543,-2.6504,1.1788,0.4417,0.1006,584,0.5091
+Inflammatory index (EDIP),z_edip_srv,Triglycerides,4.9193,3.3172,6.5463,9.56e-10,1.217,2641,4.33e-09
+Inflammatory index (EDIP),z_edip_srv,Fasting insulin,10.8317,8.1314,13.5995,3.04e-16,2.1546,2641,3.18e-15
+Inflammatory index (EDIP),z_edip_srv,CGM mean glucose,1.3807,1.0533,1.7091,9.63e-17,2.6053,2641,1.09e-15
+Inflammatory index (EDIP),z_edip_srv,HbA1c,0.2785,0.0618,0.4956,0.0117,0.2154,2641,0.0222
+Inflammatory index (EDIP),z_edip_srv,hsCRP,17.1619,6.5138,28.8745,0.0011,2.8099,426,0.0025
+Inflammatory index (EDIP),z_edip_srv,"Axis: Lipoprotein (ApoB, LDL-C)",0.0848,0.0467,0.1229,1.28e-05,0.6854,2641,2.48e-05
+Inflammatory index (EDIP),z_edip_srv,"Axis: Insulin-TG (insulin, TG, low HDL)",0.1514,0.1153,0.1875,2.04e-16,2.1616,2641,1.74e-15
+Inflammatory index (EDIP),z_edip_srv,"Axis: Glycemic (CGM, HbA1c, FPG)",0.1245,0.0864,0.1626,1.54e-10,1.4877,2641,5.50e-10
+Inflammatory index (EDIP),z_edip_srv,Axis: Inflammatory (hsCRP),0.1469,0.0541,0.2398,0.0019,2.7948,393,0.003
+Hyperinsulinemia index (EDIH),z_edih_srv,ApoB,3.452,2.1374,4.7836,1.98e-07,1.397,2641,6.57e-07
+Hyperinsulinemia index (EDIH),z_edih_srv,LDL-C,3.8359,0.7414,7.0255,0.0148,0.9213,586,0.0271
+Hyperinsulinemia index (EDIH),z_edih_srv,HDL-C,1.5668,-0.3777,3.5491,0.115,0.3134,584,0.1629
+Hyperinsulinemia index (EDIH),z_edih_srv,Triglycerides,2.6367,0.7887,4.5187,0.005,0.34,2641,0.0106
+Hyperinsulinemia index (EDIH),z_edih_srv,Fasting insulin,7.3278,4.3504,10.3902,8.37e-07,0.9689,2641,2.65e-06
+Hyperinsulinemia index (EDIH),z_edih_srv,CGM mean glucose,0.655,0.2746,1.0368,7.25e-04,0.5617,2641,0.0017
+Hyperinsulinemia index (EDIH),z_edih_srv,HbA1c,0.2933,0.0551,0.532,0.0158,0.2273,2641,0.0286
+Hyperinsulinemia index (EDIH),z_edih_srv,hsCRP,14.078,3.4842,25.7563,0.0081,1.5549,426,0.0167
+Hyperinsulinemia index (EDIH),z_edih_srv,"Axis: Lipoprotein (ApoB, LDL-C)",0.125,0.078,0.172,1.84e-07,1.4164,2641,4.82e-07
+Hyperinsulinemia index (EDIH),z_edih_srv,"Axis: Insulin-TG (insulin, TG, low HDL)",0.0893,0.0471,0.1315,3.34e-05,0.7152,2641,6.15e-05
+Hyperinsulinemia index (EDIH),z_edih_srv,"Axis: Glycemic (CGM, HbA1c, FPG)",0.0818,0.038,0.1257,2.57e-04,0.6118,2641,4.37e-04
+Hyperinsulinemia index (EDIH),z_edih_srv,Axis: Inflammatory (hsCRP),0.1212,0.0275,0.2149,0.0113,1.4478,393,0.0147
+Fiber density,z_fiber_g_per_1000kcal,ApoB,-4.3671,-5.515,-3.2053,4.24e-13,2.1773,2641,2.75e-12
+Fiber density,z_fiber_g_per_1000kcal,LDL-C,-3.1689,-6.15,-0.0932,0.0436,0.6804,586,0.0714
+Fiber density,z_fiber_g_per_1000kcal,HDL-C,-0.2002,-2.2784,1.9222,0.8519,0.0052,584,0.8844
+Fiber density,z_fiber_g_per_1000kcal,Triglycerides,-4.6203,-6.1678,-3.0473,1.44e-08,1.0111,2641,5.31e-08
+Fiber density,z_fiber_g_per_1000kcal,Fasting insulin,-8.8105,-11.3115,-6.2389,8.03e-11,1.4837,2641,4.04e-10
+Fiber density,z_fiber_g_per_1000kcal,CGM mean glucose,-1.4998,-1.8459,-1.1524,3.98e-17,2.7091,2641,5.41e-16
+Fiber density,z_fiber_g_per_1000kcal,HbA1c,-0.1965,-0.4309,0.0384,0.101,0.0923,2641,0.1461
+Fiber density,z_fiber_g_per_1000kcal,hsCRP,-20.1843,-28.1804,-11.298,2.84e-05,4.2205,426,7.88e-05
+Fiber density,z_fiber_g_per_1000kcal,"Axis: Lipoprotein (ApoB, LDL-C)",-0.1655,-0.2085,-0.1225,4.43e-14,2.2349,2641,2.32e-13
+Fiber density,z_fiber_g_per_1000kcal,"Axis: Insulin-TG (insulin, TG, low HDL)",-0.1309,-0.1695,-0.0924,2.81e-11,1.3836,2641,1.06e-10
+Fiber density,z_fiber_g_per_1000kcal,"Axis: Glycemic (CGM, HbA1c, FPG)",-0.1289,-0.1702,-0.0875,1.03e-09,1.3654,2641,3.50e-09
+Fiber density,z_fiber_g_per_1000kcal,Axis: Inflammatory (hsCRP),-0.2098,-0.3159,-0.1037,1.06e-04,4.0371,393,1.85e-04
+Primary food-share substitution model (4 terms),shares,ApoB,,,,,4.4497,2641,
+Primary food-share substitution model (4 terms),shares,LDL-C,,,,,2.9989,586,
+Primary food-share substitution model (4 terms),shares,HDL-C,,,,,0.2274,584,
+Primary food-share substitution model (4 terms),shares,Triglycerides,,,,,2.0317,2641,
+Primary food-share substitution model (4 terms),shares,Fasting insulin,,,,,3.6054,2641,
+Primary food-share substitution model (4 terms),shares,CGM mean glucose,,,,,9.3782,2641,
+Primary food-share substitution model (4 terms),shares,HbA1c,,,,,1.0928,2641,
+Primary food-share substitution model (4 terms),shares,hsCRP,,,,,6.531,426,
+Primary food-share substitution model (4 terms),shares,"Axis: Lipoprotein (ApoB, LDL-C)",,,,,4.5012,2641,
+Primary food-share substitution model (4 terms),shares,"Axis: Insulin-TG (insulin, TG, low HDL)",,,,,3.1936,2641,
+Primary food-share substitution model (4 terms),shares,"Axis: Glycemic (CGM, HbA1c, FPG)",,,,,4.7376,2641,
+Primary food-share substitution model (4 terms),shares,Axis: Inflammatory (hsCRP),,,,,5.9959,393,

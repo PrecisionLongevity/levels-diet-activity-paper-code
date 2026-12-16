@@ -1,0 +1,18 @@
+score,n_axes_better,n_axes_worse,sum_sd
+Fiber density,4,0,-0.6351
+Healthful plant-based (hPDI),4,0,-0.5944
+Mediterranean,4,0,-0.5687
+"Low-carb, healthy",4,0,-0.5608
+DASH,4,0,-0.526
+AHEI-2010,4,0,-0.5216
+Planetary health (PHDI),4,0,-0.4222
+"Low-carb, plant",2,0,-0.4177
+Plant-based (PDI),2,0,-0.3045
+HEI-2020,1,0,-0.1705
+"Low-carb, overall",1,1,0.0461
+"Low-carb, animal",0,1,0.2568
+Unhealthful plant-based (uPDI),0,3,0.3286
+Ultra-processed share,0,3,0.3719
+Hyperinsulinemia index (EDIH),0,4,0.4174
+"Low-carb, unhealthy",0,3,0.4623
+Inflammatory index (EDIP),0,4,0.5076

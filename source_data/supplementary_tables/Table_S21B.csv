@@ -1,0 +1,16 @@
+Score (per SD),Marker,n,% difference (95% CI),P
+Overall low-carbohydrate,HbA1c,2641,"0.12 (−0.09, 0.33)",0.25
+Overall low-carbohydrate,Fasting glucose,575,"0.72 (−0.07, 1.53)",0.075
+Overall low-carbohydrate,CGM mean glucose,2641,"−1.69 (−1.99, −1.38)",2.5e-26
+Animal-based low-carbohydrate,HbA1c,2641,"0.16 (−0.05, 0.37)",0.14
+Animal-based low-carbohydrate,Fasting glucose,575,"1.07 (0.25, 1.90)",0.01
+Animal-based low-carbohydrate,CGM mean glucose,2641,"−0.92 (−1.23, −0.61)",7e-09
+Plant-based low-carbohydrate,HbA1c,2641,"−0.02 (−0.22, 0.19)",0.88
+Plant-based low-carbohydrate,Fasting glucose,575,"−0.33 (−1.06, 0.41)",0.38
+Plant-based low-carbohydrate,CGM mean glucose,2641,"−1.98 (−2.28, −1.69)",5.5e-39
+Healthy low-carbohydrate,HbA1c,2641,"−0.06 (−0.27, 0.16)",0.6
+Healthy low-carbohydrate,Fasting glucose,575,"−0.60 (−1.35, 0.16)",0.12
+Healthy low-carbohydrate,CGM mean glucose,2641,"−2.09 (−2.39, −1.79)",4.9e-41
+Unhealthy low-carbohydrate,HbA1c,2641,"0.14 (−0.07, 0.36)",0.19
+Unhealthy low-carbohydrate,Fasting glucose,575,"0.98 (0.17, 1.79)",0.018
+Unhealthy low-carbohydrate,CGM mean glucose,2641,"0.02 (−0.30, 0.34)",0.9

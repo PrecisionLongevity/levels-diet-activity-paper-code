@@ -1,0 +1,71 @@
+group,marker,series,unit,value,n,source
+Whole plant in place of refined or processed (per 5% of energy),ApoB,Alone,% difference in marker,-0.99357,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),ApoB,Mutually adjusted,% difference in marker,-0.78868,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),ApoB,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,20.7035,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),Triglycerides,Alone,% difference in marker,-3.74208,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),Triglycerides,Mutually adjusted,% difference in marker,-3.00674,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),Triglycerides,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,19.9542,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),Fasting insulin,Alone,% difference in marker,-7.44777,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),Fasting insulin,Mutually adjusted,% difference in marker,-6.12155,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),Fasting insulin,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,18.3828,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),CGM mean glucose,Alone,% difference in marker,-1.31424,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),CGM mean glucose,Mutually adjusted,% difference in marker,-1.2057,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),CGM mean glucose,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,8.30899,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),hsCRP,Alone,% difference in marker,-12.3263,426,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),hsCRP,Mutually adjusted,% difference in marker,-10.5928,426,mutual_adjustment.csv (9be3841d); re-verified in S
+Whole plant in place of refined or processed (per 5% of energy),hsCRP,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,14.8837,426,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),ApoB,Alone,% difference in marker,2.87373,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),ApoB,Mutually adjusted,% difference in marker,2.71751,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),ApoB,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,5.36367,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),LDL-C,Alone,% difference in marker,2.53176,586,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),LDL-C,Mutually adjusted,% difference in marker,2.61245,586,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),LDL-C,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,-3.14659,586,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),Triglycerides,Alone,% difference in marker,2.72811,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),Triglycerides,Mutually adjusted,% difference in marker,2.15342,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),Triglycerides,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,20.843,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),Fasting insulin,Alone,% difference in marker,5.95528,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),Fasting insulin,Mutually adjusted,% difference in marker,4.83788,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),Fasting insulin,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,18.3277,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),CGM mean glucose,Alone,% difference in marker,0.509425,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),CGM mean glucose,Mutually adjusted,% difference in marker,0.423688,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),CGM mean glucose,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,16.7948,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),hsCRP,Alone,% difference in marker,13.7453,426,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),hsCRP,Mutually adjusted,% difference in marker,13.2895,426,mutual_adjustment.csv (9be3841d); re-verified in S
+Animal in place of whole plant (per 5% of energy),hsCRP,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,3.11734,426,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",ApoB,Alone,% difference in marker,-1.21486,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",ApoB,Mutually adjusted,% difference in marker,-1.14194,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",ApoB,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,6.03675,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",HDL-C,Alone,% difference in marker,2.07087,584,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",HDL-C,Mutually adjusted,% difference in marker,2.03122,584,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",HDL-C,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,1.89555,584,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",Triglycerides,Alone,% difference in marker,-4.19417,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",Triglycerides,Mutually adjusted,% difference in marker,-3.93663,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",Triglycerides,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,6.26538,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",Fasting insulin,Alone,% difference in marker,-6.27507,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",Fasting insulin,Mutually adjusted,% difference in marker,-5.81019,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",Fasting insulin,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,7.63472,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",hsCRP,Alone,% difference in marker,-8.25055,426,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",hsCRP,Mutually adjusted,% difference in marker,-8.44605,426,mutual_adjustment.csv (9be3841d); re-verified in S
+"Daily steps (per 2,000)",hsCRP,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,-2.47727,426,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),ApoB,Alone,% difference in marker,-0.818,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),ApoB,Mutually adjusted,% difference in marker,-0.46448,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),ApoB,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,43.3184,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),HDL-C,Alone,% difference in marker,1.65109,584,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),HDL-C,Mutually adjusted,% difference in marker,1.73864,584,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),HDL-C,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,-5.25694,584,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),Triglycerides,Alone,% difference in marker,-2.27912,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),Triglycerides,Mutually adjusted,% difference in marker,-1.82693,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),Triglycerides,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,20.0246,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),Fasting insulin,Alone,% difference in marker,-5.45581,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),Fasting insulin,Mutually adjusted,% difference in marker,-4.28712,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),Fasting insulin,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,21.8983,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),CGM mean glucose,Alone,% difference in marker,-0.835927,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),CGM mean glucose,Mutually adjusted,% difference in marker,-0.617827,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),CGM mean glucose,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,26.1718,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),HbA1c,Alone,% difference in marker,-0.185784,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),HbA1c,Mutually adjusted,% difference in marker,-0.134789,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),HbA1c,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,27.4675,2641,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),hsCRP,Alone,% difference in marker,-7.75122,426,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),hsCRP,Mutually adjusted,% difference in marker,-5.98987,426,mutual_adjustment.csv (9be3841d); re-verified in S
+Exercise days (per 1/wk),hsCRP,Attenuation (%),100*(|b_alone|-|b_mutual|)/|b_alone|,23.4423,426,mutual_adjustment.csv (9be3841d); re-verified in S
+All marker coefficients with P(alone) < .05,,Median attenuation (%),,16.7948,23,computed from mutual_adjustment.csv (9be3841d)

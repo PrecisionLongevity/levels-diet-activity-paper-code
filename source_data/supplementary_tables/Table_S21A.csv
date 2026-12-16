@@ -1,0 +1,16 @@
+Marker,Exposure,n,% difference (95% CI),P
+CGM mean glucose,Whole plant in place of refined or processed,2641,"−1.21 (−1.36, −1.05)",8.5e-50
+CGM mean glucose,Animal in place of refined or processed,2641,"−0.79 (−0.94, −0.63)",9.3e-24
+CGM mean glucose,Animal in place of whole plant,2641,"0.42 (0.27, 0.58)",8.9e-08
+CGM mean glucose,"Daily steps (per 2,000)",2641,"−0.00 (−0.22, 0.21)",0.97
+CGM mean glucose,Exercise days (per 1/wk),2641,"−0.62 (−0.79, −0.45)",2.5e-12
+HbA1c,Whole plant in place of refined or processed,2641,"−0.06 (−0.17, 0.05)",0.32
+HbA1c,Animal in place of refined or processed,2641,"0.03 (−0.08, 0.13)",0.6
+HbA1c,Animal in place of whole plant,2641,"0.08 (−0.03, 0.19)",0.14
+HbA1c,"Daily steps (per 2,000)",2641,"0.08 (−0.08, 0.23)",0.33
+HbA1c,Exercise days (per 1/wk),2641,"−0.13 (−0.26, −0.01)",0.037
+Fasting glucose,Whole plant in place of refined or processed,575,"−0.41 (−0.80, −0.02)",0.04
+Fasting glucose,Animal in place of refined or processed,575,"0.15 (−0.26, 0.56)",0.47
+Fasting glucose,Animal in place of whole plant,575,"0.56 (0.18, 0.94)",0.0036
+Fasting glucose,"Daily steps (per 2,000)",575,"0.36 (−0.16, 0.88)",0.18
+Fasting glucose,Exercise days (per 1/wk),575,"−0.25 (−0.71, 0.21)",0.28

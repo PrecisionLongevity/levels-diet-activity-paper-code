@@ -1,0 +1,31 @@
+variant,marker,rho,n
+no energy residualisation,ApoB,1.0,2641
+no energy residualisation,LDL-C,1.0,586
+no energy residualisation,Triglycerides,0.9975490196078433,2641
+no energy residualisation,Fasting insulin,0.9975490196078433,2641
+no energy residualisation,CGM mean glucose,1.0,2641
+no energy residualisation,hsCRP,1.0,426
+servings <-> energy share,ApoB,0.9999999999999999,2641
+servings <-> energy share,LDL-C,0.8999999999999998,586
+servings <-> energy share,Triglycerides,0.9999999999999999,2641
+servings <-> energy share,Fasting insulin,0.9999999999999999,2641
+servings <-> energy share,CGM mean glucose,0.9999999999999999,2641
+servings <-> energy share,hsCRP,0.8999999999999998,426
+high logging tier,ApoB,0.9754901960784315,632
+high logging tier,LDL-C,0.9191176470588237,165
+high logging tier,Triglycerides,0.911764705882353,632
+high logging tier,Fasting insulin,0.9607843137254902,632
+high logging tier,CGM mean glucose,0.9436274509803922,632
+high logging tier,hsCRP,0.8725490196078433,118
+low logging tier,ApoB,0.9705882352941178,1239
+low logging tier,LDL-C,0.37500000000000006,249
+low logging tier,Triglycerides,0.9754901960784315,1239
+low logging tier,Fasting insulin,0.9411764705882353,1239
+low logging tier,CGM mean glucose,0.982843137254902,1239
+low logging tier,hsCRP,0.9019607843137255,174
+>=28 logged days,ApoB,0.9803921568627453,1815
+>=28 logged days,LDL-C,0.982843137254902,424
+>=28 logged days,Triglycerides,0.982843137254902,1815
+>=28 logged days,Fasting insulin,0.9705882352941178,1815
+>=28 logged days,CGM mean glucose,0.9926470588235295,1815
+>=28 logged days,hsCRP,0.9926470588235295,304

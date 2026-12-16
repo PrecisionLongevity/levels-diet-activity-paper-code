@@ -1,0 +1,35 @@
+statistic,method,value,p,n_groups
+Panel C: post-meal glucose response vs CGM mean glucose association,Spearman rho across 29 food groups,0.6762749650913068,5.647091666597492e-05,29
+Panel B: post-meal glucose response vs fasting insulin association,Spearman rho across 29 food groups,0.3446661843944401,0.06709987725013959,29
+Whole plant groups higher on Insulin-TG axis at q<.05,count,0.0,,8
+Whole plant groups lower on Insulin-TG axis at q<.05,count,6.0,,8
+Whole plant groups with negative point estimate on Insulin-TG axis,count,8.0,,8
+Whole plant groups higher on Lipoprotein axis at q<.05,count,0.0,,8
+Whole plant groups lower on Lipoprotein axis at q<.05,count,6.0,,8
+Whole plant groups with negative point estimate on Lipoprotein axis,count,8.0,,8
+Animal groups higher on Insulin-TG axis at q<.05,count,3.0,,8
+Animal groups lower on Insulin-TG axis at q<.05,count,1.0,,8
+Animal groups with negative point estimate on Insulin-TG axis,count,3.0,,8
+Animal groups higher on Lipoprotein axis at q<.05,count,5.0,,8
+Animal groups lower on Lipoprotein axis at q<.05,count,0.0,,8
+Animal groups with negative point estimate on Lipoprotein axis,count,0.0,,8
+Refined or processed groups higher on Insulin-TG axis at q<.05,count,4.0,,7
+Refined or processed groups lower on Insulin-TG axis at q<.05,count,0.0,,7
+Refined or processed groups with negative point estimate on Insulin-TG axis,count,1.0,,7
+Refined or processed groups higher on Lipoprotein axis at q<.05,count,0.0,,7
+Refined or processed groups lower on Lipoprotein axis at q<.05,count,1.0,,7
+Refined or processed groups with negative point estimate on Lipoprotein axis,count,6.0,,7
+Other groups higher on Insulin-TG axis at q<.05,count,1.0,,6
+Other groups lower on Insulin-TG axis at q<.05,count,1.0,,6
+Other groups with negative point estimate on Insulin-TG axis,count,4.0,,6
+Other groups higher on Lipoprotein axis at q<.05,count,1.0,,6
+Other groups lower on Lipoprotein axis at q<.05,count,1.0,,6
+Other groups with negative point estimate on Lipoprotein axis,count,4.0,,6
+Groups drawn hollow (mean share in S < 2% of energy),count,12.0,,29
+Groups with q_BH<.05 on ApoB,count,14.0,,29
+Groups with q_BH<.05 on Fasting insulin,count,17.0,,29
+Groups with q_BH<.05 on CGM mean glucose,count,15.0,,29
+Groups with q_BH<.05 on Triglycerides,count,14.0,,29
+Groups with q_BH<.05 on Lipoprotein axis,count,14.0,,29
+Groups with q_BH<.05 on Insulin-TG axis,count,16.0,,29
+Groups with q_BH<.05 on Glycemic axis,count,14.0,,29

@@ -1,0 +1,541 @@
+variant,score,marker,pct,p,n
+primary,Mediterranean,ApoB,-2.3716711847276315,8.21837556098971e-06,2641
+primary,Mediterranean,LDL-C,-2.853375236726194,0.0789805740057109,586
+primary,Mediterranean,Triglycerides,-5.615547442362484,1.67544887501311e-13,2641
+primary,Mediterranean,Fasting insulin,-9.077840166926478,3.088458213605622e-13,2641
+primary,Mediterranean,CGM mean glucose,-1.0147182628055873,1.7141787642694398e-10,2641
+primary,Mediterranean,hsCRP,-22.9551284506623,6.563915810076175e-07,426
+primary,AHEI-2010,ApoB,-3.079671462591733,1.4137682763756051e-08,2641
+primary,AHEI-2010,LDL-C,-2.366397357690161,0.15313688155993688,586
+primary,AHEI-2010,Triglycerides,-4.5257192986452,9.718890044404775e-09,2641
+primary,AHEI-2010,Fasting insulin,-9.206367231495364,3.2030273962988367e-13,2641
+primary,AHEI-2010,CGM mean glucose,-0.7148037109448069,7.76804180940454e-06,2641
+primary,AHEI-2010,hsCRP,-18.02785030117832,5.94898707275774e-05,426
+primary,HEI-2020,ApoB,-1.7007604940854435,0.0020898230231198747,2641
+primary,HEI-2020,LDL-C,-0.5897573236862286,0.7345275753847098,586
+primary,HEI-2020,Triglycerides,-1.4299017003974228,0.06865258712837184,2641
+primary,HEI-2020,Fasting insulin,-1.7832333573605723,0.17662508367482066,2641
+primary,HEI-2020,CGM mean glucose,0.19740102545962657,0.20901053967500316,2641
+primary,HEI-2020,hsCRP,-8.107089755791236,0.052210704335140634,426
+primary,DASH,ApoB,-3.0467918353083547,1.1201153749503934e-08,2641
+primary,DASH,LDL-C,-2.549789360596037,0.1317724480614974,586
+primary,DASH,Triglycerides,-5.288940217290843,5.94053651446697e-11,2641
+primary,DASH,Fasting insulin,-9.760210120149566,8.068192135846205e-15,2641
+primary,DASH,CGM mean glucose,-1.0644120392425265,2.87647112624685e-11,2641
+primary,DASH,hsCRP,-16.31749688008513,0.0008123248478765166,426
+primary,Planetary health (PHDI),ApoB,-3.6970157871755447,7.654205511965082e-12,2641
+primary,Planetary health (PHDI),LDL-C,-3.5781893331617027,0.010881254788772169,586
+primary,Planetary health (PHDI),Triglycerides,-2.891068874804901,0.0002031808914669706,2641
+primary,Planetary health (PHDI),Fasting insulin,-6.728491892728982,5.5508646703234696e-08,2641
+primary,Planetary health (PHDI),CGM mean glucose,-0.7402988995664685,3.5992767924540864e-06,2641
+primary,Planetary health (PHDI),hsCRP,-13.519185221977523,0.0024190909108299102,426
+primary,Plant-based (PDI),ApoB,-4.155518363156347,5.4237611870370115e-14,2641
+primary,Plant-based (PDI),LDL-C,-3.095918013868399,0.08886623234872029,586
+primary,Plant-based (PDI),Triglycerides,-1.1735179219171528,0.13631230884551468,2641
+primary,Plant-based (PDI),Fasting insulin,-2.551474734913654,0.04809296820838187,2641
+primary,Plant-based (PDI),CGM mean glucose,0.4294541133033931,0.009183656051459405,2641
+primary,Plant-based (PDI),hsCRP,-12.357138053592479,0.010145465535227303,426
+primary,Healthful plant-based (hPDI),ApoB,-2.472124740514303,6.733916079437558e-06,2641
+primary,Healthful plant-based (hPDI),LDL-C,-1.5736672998506833,0.3328217032400548,586
+primary,Healthful plant-based (hPDI),Triglycerides,-5.7151888161734234,1.5294296108730047e-13,2641
+primary,Healthful plant-based (hPDI),Fasting insulin,-12.740000373144994,3.5244655620796676e-26,2641
+primary,Healthful plant-based (hPDI),CGM mean glucose,-1.9593144622186855,8.851268521036557e-36,2641
+primary,Healthful plant-based (hPDI),hsCRP,-16.81749020174972,0.0006856815866476823,426
+primary,Unhealthful plant-based (uPDI),ApoB,-1.049652531019234,0.05044092103289221,2641
+primary,Unhealthful plant-based (uPDI),LDL-C,-1.7727067310202926,0.2653583161591878,586
+primary,Unhealthful plant-based (uPDI),Triglycerides,4.794657536961267,3.821886081630783e-09,2641
+primary,Unhealthful plant-based (uPDI),Fasting insulin,8.739610548765711,7.343744820561263e-12,2641
+primary,Unhealthful plant-based (uPDI),CGM mean glucose,1.571902967473875,1.919205469215911e-23,2641
+primary,Unhealthful plant-based (uPDI),hsCRP,17.03327970901711,0.0032773730799255216,426
+primary,"Low-carb, overall",ApoB,3.8607152487493153,2.7298874290660466e-12,2641
+primary,"Low-carb, overall",LDL-C,2.6578056388399034,0.11652643814449454,586
+primary,"Low-carb, overall",Triglycerides,-1.8777241198441317,0.018122701848471104,2641
+primary,"Low-carb, overall",Fasting insulin,-1.8973469074803262,0.13654207433467555,2641
+primary,"Low-carb, overall",CGM mean glucose,-1.686505994513638,2.534027500561129e-26,2641
+primary,"Low-carb, overall",hsCRP,6.65388509274068,0.2282166910207012,426
+primary,"Low-carb, animal",ApoB,4.870255294971599,5.4652061255682045e-19,2641
+primary,"Low-carb, animal",LDL-C,4.360901997041623,0.010978856237890872,586
+primary,"Low-carb, animal",Triglycerides,0.2577403233164688,0.7496344965844076,2641
+primary,"Low-carb, animal",Fasting insulin,2.7216272801383354,0.03742527679080404,2641
+primary,"Low-carb, animal",CGM mean glucose,-0.9232184931073988,6.968502571382907e-09,2641
+primary,"Low-carb, animal",hsCRP,13.217527986834511,0.016312624171775498,426
+primary,"Low-carb, plant",ApoB,-1.0894307572231696,0.047762375015071544,2641
+primary,"Low-carb, plant",LDL-C,-0.49574626176301706,0.7653082730218163,586
+primary,"Low-carb, plant",Triglycerides,-4.7183034488909925,1.6632507354626827e-09,2641
+primary,"Low-carb, plant",Fasting insulin,-9.32397020381201,2.1394497295706677e-14,2641
+primary,"Low-carb, plant",CGM mean glucose,-1.9825673406589033,5.4826490841696474e-39,2641
+primary,"Low-carb, plant",hsCRP,-10.706581525816915,0.027708938685618818,426
+primary,"Low-carb, healthy",ApoB,-2.2583189736313756,3.90070819042556e-05,2641
+primary,"Low-carb, healthy",LDL-C,-1.8819601285559173,0.26525588957952817,586
+primary,"Low-carb, healthy",Triglycerides,-5.126160640104132,9.21984599344406e-11,2641
+primary,"Low-carb, healthy",Fasting insulin,-11.544955369595797,3.2984304827444787e-21,2641
+primary,"Low-carb, healthy",CGM mean glucose,-2.0881083944310035,4.941249627387017e-41,2641
+primary,"Low-carb, healthy",hsCRP,-16.26397408880142,0.0007427497787183564,426
+primary,"Low-carb, unhealthy",ApoB,4.623169299816695,2.554876088564475e-17,2641
+primary,"Low-carb, unhealthy",LDL-C,3.708748867538006,0.025820624731534878,586
+primary,"Low-carb, unhealthy",Triglycerides,2.9163649555820683,0.00037465031892644404,2641
+primary,"Low-carb, unhealthy",Fasting insulin,7.5359395932823645,2.5282980415170895e-08,2641
+primary,"Low-carb, unhealthy",CGM mean glucose,0.020016236874127458,0.9017453980665702,2641
+primary,"Low-carb, unhealthy",hsCRP,22.408233251749238,8.116769522940332e-05,426
+primary,Ultra-processed share,ApoB,1.5549250916859307,0.005636899475789649,2641
+primary,Ultra-processed share,LDL-C,1.2023470763293318,0.42353851242746043,586
+primary,Ultra-processed share,Triglycerides,3.376472386164764,6.791190822660295e-05,2641
+primary,Ultra-processed share,Fasting insulin,7.723075984763824,5.6020867652150065e-08,2641
+primary,Ultra-processed share,CGM mean glucose,1.4448194700100885,7.32866549013379e-17,2641
+primary,Ultra-processed share,hsCRP,10.923136318244488,0.03962928472627362,426
+primary,Inflammatory index (EDIP),ApoB,2.314682292111783,2.576649477542367e-05,2641
+primary,Inflammatory index (EDIP),LDL-C,2.818260028776521,0.061603499176392545,586
+primary,Inflammatory index (EDIP),Triglycerides,4.919311665296306,9.559062355420772e-10,2641
+primary,Inflammatory index (EDIP),Fasting insulin,10.831737898715616,3.035957847145412e-16,2641
+primary,Inflammatory index (EDIP),CGM mean glucose,1.3806667809245852,9.625192783777097e-17,2641
+primary,Inflammatory index (EDIP),hsCRP,17.161925288027007,0.0011218500588903492,426
+primary,Hyperinsulinemia index (EDIH),ApoB,3.4520032900807536,1.9818610459672873e-07,2641
+primary,Hyperinsulinemia index (EDIH),LDL-C,3.835885124376759,0.014750323075733623,586
+primary,Hyperinsulinemia index (EDIH),Triglycerides,2.636749130090905,0.004995191382865023,2641
+primary,Hyperinsulinemia index (EDIH),Fasting insulin,7.327788791797076,8.365063835242424e-07,2641
+primary,Hyperinsulinemia index (EDIH),CGM mean glucose,0.6550023815468364,0.0007252230855656738,2641
+primary,Hyperinsulinemia index (EDIH),hsCRP,14.077993390134537,0.008080280891052576,426
+primary,Fiber density,ApoB,-4.367095710253707,4.2401259084507796e-13,2641
+primary,Fiber density,LDL-C,-3.168923755458266,0.0435511110004899,586
+primary,Fiber density,Triglycerides,-4.6203057574836635,1.4435458745178556e-08,2641
+primary,Fiber density,Fasting insulin,-8.810488636682493,8.025546396781336e-11,2641
+primary,Fiber density,CGM mean glucose,-1.4997649793157848,3.976133503840663e-17,2641
+primary,Fiber density,hsCRP,-20.18433873573106,2.8404008655678612e-05,426
+no energy residualisation,Mediterranean,ApoB,-2.3738866825025866,8.218375560988248e-06,2641
+no energy residualisation,Mediterranean,LDL-C,-2.856034099383919,0.07898057400571078,586
+no energy residualisation,Mediterranean,Triglycerides,-5.620704646146351,1.6754488750129704e-13,2641
+no energy residualisation,Mediterranean,Fasting insulin,-9.08602063698008,3.0884582136057343e-13,2641
+no energy residualisation,Mediterranean,CGM mean glucose,-1.0156727521379167,1.7141787642694956e-10,2641
+no energy residualisation,Mediterranean,hsCRP,-22.97412227361815,6.563915810076029e-07,426
+no energy residualisation,AHEI-2010,ApoB,-3.1530317215709545,1.4137682763735215e-08,2641
+no energy residualisation,AHEI-2010,LDL-C,-2.4229798695539557,0.15313688155995062,586
+no energy residualisation,AHEI-2010,Triglycerides,-4.632693666762179,9.7188900443949e-09,2641
+no energy residualisation,AHEI-2010,Fasting insulin,-9.41838428376164,3.2030273962988953e-13,2641
+no energy residualisation,AHEI-2010,CGM mean glucose,-0.7320430875665664,7.768041809374697e-06,2641
+no energy residualisation,AHEI-2010,hsCRP,-18.421354068775287,5.9489870727574616e-05,426
+no energy residualisation,HEI-2020,ApoB,-1.7037169034875888,0.002089823023120253,2641
+no energy residualisation,HEI-2020,LDL-C,-0.5907882893863103,0.734527575384748,586
+no energy residualisation,HEI-2020,Triglycerides,-1.4323907166521366,0.06865258712837682,2641
+no energy residualisation,HEI-2020,Fasting insulin,-1.786331821534631,0.1766250836748242,2641
+no energy residualisation,HEI-2020,CGM mean glucose,0.1977474722206125,0.20901053967495387,2641
+no energy residualisation,HEI-2020,hsCRP,-8.120710556750339,0.05221070433513998,426
+no energy residualisation,DASH,ApoB,-3.125908631911628,1.1201153749500455e-08,2641
+no energy residualisation,DASH,LDL-C,-2.616175139927222,0.1317724480614965,586
+no energy residualisation,DASH,Triglycerides,-5.424628921218272,5.940536514466214e-11,2641
+no energy residualisation,DASH,Fasting insulin,-10.004394855769718,8.068192135845736e-15,2641
+no energy residualisation,DASH,CGM mean glucose,-1.092341469116775,2.8764711262441036e-11,2641
+no energy residualisation,DASH,hsCRP,-16.709885115699777,0.0008123248478766186,426
+no energy residualisation,Planetary health (PHDI),ApoB,-3.708674528532711,7.654205511982952e-12,2641
+no energy residualisation,Planetary health (PHDI),LDL-C,-3.5894803735887706,0.010881254788770799,586
+no energy residualisation,Planetary health (PHDI),Triglycerides,-2.9002244247587043,0.0002031808914671548,2641
+no energy residualisation,Planetary health (PHDI),Fasting insulin,-6.749369863571161,5.550864670323868e-08,2641
+no energy residualisation,Planetary health (PHDI),CGM mean glucose,-0.742669289857318,3.5992767924742526e-06,2641
+no energy residualisation,Planetary health (PHDI),hsCRP,-13.559546025834251,0.0024190909108299757,426
+no energy residualisation,Plant-based (PDI),ApoB,-4.177497979993703,5.4237611870413824e-14,2641
+no energy residualisation,Plant-based (PDI),LDL-C,-3.112384443547569,0.08886623234871074,586
+no energy residualisation,Plant-based (PDI),Triglycerides,-1.1798217415179124,0.13631230884553397,2641
+no energy residualisation,Plant-based (PDI),Fasting insulin,-2.565083861297012,0.04809296820838053,2641
+no energy residualisation,Plant-based (PDI),CGM mean glucose,0.4317797708690563,0.009183656051454827,2641
+no energy residualisation,Plant-based (PDI),hsCRP,-12.419583444861232,0.010145465535226614,426
+no energy residualisation,Healthful plant-based (hPDI),ApoB,-2.47282168120212,6.73391607943937e-06,2641
+no energy residualisation,Healthful plant-based (hPDI),LDL-C,-1.574112994052129,0.3328217032400925,586
+no energy residualisation,Healthful plant-based (hPDI),Triglycerides,-5.716772830411912,1.5294296108733528e-13,2641
+no energy residualisation,Healthful plant-based (hPDI),Fasting insulin,-12.743395113238904,3.524465562080475e-26,2641
+no energy residualisation,Healthful plant-based (hPDI),CGM mean glucose,-1.9598682877202407,8.85126852106364e-36,2641
+no energy residualisation,Healthful plant-based (hPDI),hsCRP,-16.821862667017328,0.0006856815866476664,426
+no energy residualisation,Unhealthful plant-based (uPDI),ApoB,-1.0508621034873755,0.050440921032869936,2641
+no energy residualisation,Unhealthful plant-based (uPDI),LDL-C,-1.7747420151068383,0.2653583161592036,586
+no energy residualisation,Unhealthful plant-based (uPDI),Triglycerides,4.80034320631664,3.821886081633769e-09,2641
+no energy residualisation,Unhealthful plant-based (uPDI),Fasting insulin,8.75016564899991,7.34374482056185e-12,2641
+no energy residualisation,Unhealthful plant-based (uPDI),CGM mean glucose,1.5737382139255232,1.919205469227961e-23,2641
+no energy residualisation,Unhealthful plant-based (uPDI),hsCRP,17.054606587366308,0.003277373079925349,426
+no energy residualisation,"Low-carb, overall",ApoB,3.8745409811639746,2.7298874290616458e-12,2641
+no energy residualisation,"Low-carb, overall",LDL-C,2.6672684147200982,0.11652643814450367,586
+no energy residualisation,"Low-carb, overall",Triglycerides,-1.8842597340511418,0.01812270184847611,2641
+no energy residualisation,"Low-carb, overall",Fasting insulin,-1.903950156056112,0.1365420743346741,2641
+no energy residualisation,"Low-carb, overall",CGM mean glucose,-1.692381808302187,2.5340275005778015e-26,2641
+no energy residualisation,"Low-carb, overall",hsCRP,6.678030219207514,0.22821669102070452,426
+no energy residualisation,"Low-carb, animal",ApoB,4.902166406577834,5.4652061255638e-19,2641
+no energy residualisation,"Low-carb, animal",LDL-C,4.3894063027741765,0.01097885623789241,586
+no energy residualisation,"Low-carb, animal",Triglycerides,0.25939146247199574,0.7496344965843815,2641
+no energy residualisation,"Low-carb, animal",Fasting insulin,2.7392763876488857,0.037425276790804124,2641
+no energy residualisation,"Low-carb, animal",CGM mean glucose,-0.9290976478775264,6.968502571397137e-09,2641
+no energy residualisation,"Low-carb, animal",hsCRP,13.30748594981874,0.01631262417177625,426
+no energy residualisation,"Low-carb, plant",ApoB,-1.0897545114377465,0.047762375015069684,2641
+no energy residualisation,"Low-carb, plant",LDL-C,-0.4958940285506088,0.765308273021815,586
+no energy residualisation,"Low-carb, plant",Triglycerides,-4.719679525243848,1.6632507354624524e-09,2641
+no energy residualisation,"Low-carb, plant",Fasting insulin,-9.326622150342374,2.1394497295708148e-14,2641
+no energy residualisation,"Low-carb, plant",CGM mean glucose,-1.9831538411545608,5.482649084164004e-39,2641
+no energy residualisation,"Low-carb, plant",hsCRP,-10.709602997335537,0.027708938685615553,426
+no energy residualisation,"Low-carb, healthy",ApoB,-2.2600228100675963,3.900708190427917e-05,2641
+no energy residualisation,"Low-carb, healthy",LDL-C,-1.8833827557712084,0.26525588957951607,586
+no energy residualisation,"Low-carb, healthy",Triglycerides,-5.129970618954232,9.219845993450428e-11,2641
+no energy residualisation,"Low-carb, healthy",Fasting insulin,-11.553236257048553,3.298430482744834e-21,2641
+no energy residualisation,"Low-carb, healthy",CGM mean glucose,-2.0896851891169916,4.941249627421048e-41,2641
+no energy residualisation,"Low-carb, healthy",hsCRP,-16.275316343459252,0.0007427497787184712,426
+no energy residualisation,"Low-carb, unhealthy",ApoB,4.640751598100934,2.5548760885676946e-17,2641
+no energy residualisation,"Low-carb, unhealthy",LDL-C,3.7227919650159436,0.025820624731533962,586
+no energy residualisation,"Low-carb, unhealthy",Triglycerides,2.9273655138949266,0.00037465031892660894,2641
+no energy residualisation,"Low-carb, unhealthy",Fasting insulin,7.564993179734074,2.528298041517191e-08,2641
+no energy residualisation,"Low-carb, unhealthy",CGM mean glucose,0.020090666945279168,0.9017453980668664,2641
+no energy residualisation,"Low-carb, unhealthy",hsCRP,22.500290724142232,8.116769522942225e-05,426
+no energy residualisation,Ultra-processed share,ApoB,1.5566497369539576,0.005636899475787307,2641
+no energy residualisation,Ultra-processed share,LDL-C,1.2036783454250894,0.4235385124274208,586
+no energy residualisation,Ultra-processed share,Triglycerides,3.380250738669787,6.791190822657279e-05,2641
+no energy residualisation,Ultra-processed share,Fasting insulin,7.731896678670353,5.6020867652147914e-08,2641
+no energy residualisation,Ultra-processed share,CGM mean glucose,1.4464211238591247,7.328665490101367e-17,2641
+no energy residualisation,Ultra-processed share,hsCRP,10.93579327163161,0.039629284726274215,426
+no energy residualisation,Inflammatory index (EDIP),ApoB,2.320165911042011,2.5766494775409273e-05,2641
+no energy residualisation,Inflammatory index (EDIP),LDL-C,2.824953032686949,0.06160349917639667,586
+no energy residualisation,Inflammatory index (EDIP),Triglycerides,4.931112683608731,9.559062355415272e-10,2641
+no energy residualisation,Inflammatory index (EDIP),Fasting insulin,10.858436953094923,3.0359578471449966e-16,2641
+no energy residualisation,Inflammatory index (EDIP),CGM mean glucose,1.383922708636149,9.625192783732367e-17,2641
+no energy residualisation,Inflammatory index (EDIP),hsCRP,17.20539539298909,0.0011218500588905521,426
+no energy residualisation,Hyperinsulinemia index (EDIH),ApoB,3.5013679032201708,1.981861045967033e-07,2641
+no energy residualisation,Hyperinsulinemia index (EDIH),LDL-C,3.8908418591028067,0.01475032307573252,586
+no energy residualisation,Hyperinsulinemia index (EDIH),Triglycerides,2.6743051683459953,0.004995191382864624,2641
+no energy residualisation,Hyperinsulinemia index (EDIH),Fasting insulin,7.434533597385268,8.365063835242284e-07,2641
+no energy residualisation,Hyperinsulinemia index (EDIH),CGM mean glucose,0.6642402558271812,0.0007252230855653324,2641
+no energy residualisation,Hyperinsulinemia index (EDIH),hsCRP,14.289401795030756,0.008080280891052538,426
+no energy residualisation,Fiber density,ApoB,-4.370428388993446,4.240125908451256e-13,2641
+no energy residualisation,Fiber density,LDL-C,-3.1713572796267187,0.043551111000487364,586
+no energy residualisation,Fiber density,Triglycerides,-4.623826959056061,1.443545874517982e-08,2641
+no energy residualisation,Fiber density,Fasting insulin,-8.8170522593701,8.025546396780779e-11,2641
+no energy residualisation,Fiber density,CGM mean glucose,-1.5009266308349964,3.976133503842466e-17,2641
+no energy residualisation,Fiber density,hsCRP,-20.198381148059255,2.840400865567363e-05,426
+servings <-> energy share,AHEI-2010,ApoB,-3.4208312411741417,2.8014405441709063e-10,2641
+servings <-> energy share,AHEI-2010,LDL-C,-3.4036208854973324,0.034649743591708485,586
+servings <-> energy share,AHEI-2010,Triglycerides,-4.712342281885483,2.163238964855861e-09,2641
+servings <-> energy share,AHEI-2010,Fasting insulin,-8.705726813796574,5.013606246721584e-12,2641
+servings <-> energy share,AHEI-2010,CGM mean glucose,-0.706811765093093,6.943193525284246e-06,2641
+servings <-> energy share,AHEI-2010,hsCRP,-17.78409866105754,5.894232907256572e-05,426
+servings <-> energy share,HEI-2020,ApoB,-1.946781814890997,0.00038362536270544154,2641
+servings <-> energy share,HEI-2020,LDL-C,-1.5442791143612027,0.35122811802978837,586
+servings <-> energy share,HEI-2020,Triglycerides,-1.4831465410936175,0.060126197715529656,2641
+servings <-> energy share,HEI-2020,Fasting insulin,-2.4528653509024707,0.07025615694557506,2641
+servings <-> energy share,HEI-2020,CGM mean glucose,0.1172836746011825,0.45411230595972474,2641
+servings <-> energy share,HEI-2020,hsCRP,-12.50052380757819,0.0017300444926799357,426
+servings <-> energy share,DASH,ApoB,-3.2294686699942616,1.689742929943629e-09,2641
+servings <-> energy share,DASH,LDL-C,-3.1999949863395045,0.04908858013692464,586
+servings <-> energy share,DASH,Triglycerides,-5.235030922255106,8.35116859990242e-11,2641
+servings <-> energy share,DASH,Fasting insulin,-9.886395647740258,1.0157851363309408e-14,2641
+servings <-> energy share,DASH,CGM mean glucose,-1.1201408653194846,1.6217650482685862e-12,2641
+servings <-> energy share,DASH,hsCRP,-17.672578752772722,0.00021408596793845124,426
+servings <-> energy share,Inflammatory index (EDIP),ApoB,2.206034376686958,2.9401223009186572e-05,2641
+servings <-> energy share,Inflammatory index (EDIP),LDL-C,2.2367756050624337,0.15732575497398127,586
+servings <-> energy share,Inflammatory index (EDIP),Triglycerides,4.212914593057434,1.4255958143975414e-07,2641
+servings <-> energy share,Inflammatory index (EDIP),Fasting insulin,10.14146902043484,2.678314800194062e-15,2641
+servings <-> energy share,Inflammatory index (EDIP),CGM mean glucose,1.2647848650275506,3.1977771617535144e-14,2641
+servings <-> energy share,Inflammatory index (EDIP),hsCRP,15.71718295633724,0.0036075383025277064,426
+servings <-> energy share,Hyperinsulinemia index (EDIH),ApoB,4.263527792877397,5.715899207826576e-12,2641
+servings <-> energy share,Hyperinsulinemia index (EDIH),LDL-C,3.531807985171568,0.029999564438576213,586
+servings <-> energy share,Hyperinsulinemia index (EDIH),Triglycerides,2.8081934650635105,0.0014362794331143336,2641
+servings <-> energy share,Hyperinsulinemia index (EDIH),Fasting insulin,8.145717713717076,1.147518237163662e-08,2641
+servings <-> energy share,Hyperinsulinemia index (EDIH),CGM mean glucose,0.7092624242774832,6.209599660474397e-05,2641
+servings <-> energy share,Hyperinsulinemia index (EDIH),hsCRP,18.992931310279786,0.0008640896108757928,426
+high logging tier,Mediterranean,ApoB,-5.002267888303692,1.0424269049113445e-05,632
+high logging tier,Mediterranean,LDL-C,-9.995696479707789,0.0027750794019429747,165
+high logging tier,Mediterranean,Triglycerides,-7.819688000915065,2.2738775681236398e-07,632
+high logging tier,Mediterranean,Fasting insulin,-9.038063380967131,0.0012325541508266217,632
+high logging tier,Mediterranean,CGM mean glucose,-0.4770107601767961,0.14455076777771775,632
+high logging tier,Mediterranean,hsCRP,-22.370389507917594,0.10598221788081541,118
+high logging tier,AHEI-2010,ApoB,-6.097827958295483,3.3601336350244542e-06,632
+high logging tier,AHEI-2010,LDL-C,-8.41018675487642,0.020012654723892836,165
+high logging tier,AHEI-2010,Triglycerides,-6.395623145566248,9.913813313853206e-05,632
+high logging tier,AHEI-2010,Fasting insulin,-7.524257007428673,0.00824146046249075,632
+high logging tier,AHEI-2010,CGM mean glucose,0.10641931829893281,0.7598933045219314,632
+high logging tier,AHEI-2010,hsCRP,-11.250937267448052,0.4214504388322824,118
+high logging tier,HEI-2020,ApoB,-3.814637129568311,0.006180710262620108,632
+high logging tier,HEI-2020,LDL-C,-3.834662040959202,0.2681839873419941,165
+high logging tier,HEI-2020,Triglycerides,-3.386515513910126,0.05248037590640309,632
+high logging tier,HEI-2020,Fasting insulin,0.8325480323246239,0.7841552439089716,632
+high logging tier,HEI-2020,CGM mean glucose,0.9478599669702277,0.0014278343171097857,632
+high logging tier,HEI-2020,hsCRP,-7.790890261417189,0.48605065640008693,118
+high logging tier,DASH,ApoB,-5.239730277070677,1.4512466379987424e-05,632
+high logging tier,DASH,LDL-C,-10.00350724780013,0.005913598488976754,165
+high logging tier,DASH,Triglycerides,-5.797602494787995,0.00035559402748868254,632
+high logging tier,DASH,Fasting insulin,-8.812659112636211,0.000395309638504819,632
+high logging tier,DASH,CGM mean glucose,-0.7995022220949437,0.014321688591737158,632
+high logging tier,DASH,hsCRP,-18.300462796199653,0.10762979537795642,118
+high logging tier,Planetary health (PHDI),ApoB,-5.8409349330214155,3.4522315879111238e-06,632
+high logging tier,Planetary health (PHDI),LDL-C,-6.897330014831198,0.04027956826414105,165
+high logging tier,Planetary health (PHDI),Triglycerides,-3.6892983498153455,0.023456581631887064,632
+high logging tier,Planetary health (PHDI),Fasting insulin,-6.861986830901941,0.005549083164246247,632
+high logging tier,Planetary health (PHDI),CGM mean glucose,-0.4886456722676229,0.12581234733795277,632
+high logging tier,Planetary health (PHDI),hsCRP,-15.447905627632508,0.13127319346046085,118
+high logging tier,Plant-based (PDI),ApoB,-5.6598569392135545,3.7756966814120513e-06,632
+high logging tier,Plant-based (PDI),LDL-C,-10.228119101176858,0.0015519887347096827,165
+high logging tier,Plant-based (PDI),Triglycerides,-0.10977079523105715,0.9450762788186464,632
+high logging tier,Plant-based (PDI),Fasting insulin,0.2983468674061669,0.9159220658280037,632
+high logging tier,Plant-based (PDI),CGM mean glucose,0.9139649658959286,0.003335137976353324,632
+high logging tier,Plant-based (PDI),hsCRP,3.1105823282684355,0.8235809911148959,118
+high logging tier,Healthful plant-based (hPDI),ApoB,-3.5913663296000635,0.003582606676944228,632
+high logging tier,Healthful plant-based (hPDI),LDL-C,-5.824163542310458,0.09301360584795608,165
+high logging tier,Healthful plant-based (hPDI),Triglycerides,-5.574063095966807,0.00031813072991765417,632
+high logging tier,Healthful plant-based (hPDI),Fasting insulin,-16.058450429048108,1.2107565485221766e-12,632
+high logging tier,Healthful plant-based (hPDI),CGM mean glucose,-2.1038120901260413,2.9634565796439333e-12,632
+high logging tier,Healthful plant-based (hPDI),hsCRP,-17.595153893118663,0.17424036230760076,118
+high logging tier,Unhealthful plant-based (uPDI),ApoB,-0.6665540508141987,0.5402768467871344,632
+high logging tier,Unhealthful plant-based (uPDI),LDL-C,-1.8254741903140967,0.5812763689187859,165
+high logging tier,Unhealthful plant-based (uPDI),Triglycerides,7.413006896226904,8.608388733405745e-06,632
+high logging tier,Unhealthful plant-based (uPDI),Fasting insulin,10.675478963599417,0.00024996183429394723,632
+high logging tier,Unhealthful plant-based (uPDI),CGM mean glucose,1.6278528585011287,1.1809449878191861e-06,632
+high logging tier,Unhealthful plant-based (uPDI),hsCRP,38.990630972540515,0.012384921763471926,118
+high logging tier,"Low-carb, overall",ApoB,5.445837515861541,1.1961337379478319e-05,632
+high logging tier,"Low-carb, overall",LDL-C,4.62502398064845,0.1797039629651178,165
+high logging tier,"Low-carb, overall",Triglycerides,-2.2627331245482623,0.17973235075444804,632
+high logging tier,"Low-carb, overall",Fasting insulin,-5.152319082271688,0.06952973945681305,632
+high logging tier,"Low-carb, overall",CGM mean glucose,-2.007656937231303,3.915576958205342e-10,632
+high logging tier,"Low-carb, overall",hsCRP,-8.821786141338038,0.4250182543847809,118
+high logging tier,"Low-carb, animal",ApoB,7.652062712027671,1.8847727238782086e-09,632
+high logging tier,"Low-carb, animal",LDL-C,10.924307072330038,0.001349261527363534,165
+high logging tier,"Low-carb, animal",Triglycerides,0.4858069833385059,0.7771128435451201,632
+high logging tier,"Low-carb, animal",Fasting insulin,2.713275216009407,0.3385230058865024,632
+high logging tier,"Low-carb, animal",CGM mean glucose,-0.9930773897345802,0.0023750685795411483,632
+high logging tier,"Low-carb, animal",hsCRP,-0.4482959533546875,0.970720570577253,118
+high logging tier,"Low-carb, plant",ApoB,-1.6809670225051292,0.1633566068211878,632
+high logging tier,"Low-carb, plant",LDL-C,-3.6877049635575503,0.25096781506547916,165
+high logging tier,"Low-carb, plant",Triglycerides,-4.973206926618573,0.001597240486109148,632
+high logging tier,"Low-carb, plant",Fasting insulin,-13.084264978407603,1.3290465282921322e-07,632
+high logging tier,"Low-carb, plant",CGM mean glucose,-2.2523050818187897,2.951832954548788e-15,632
+high logging tier,"Low-carb, plant",hsCRP,-8.66803715231704,0.35457830788862377,118
+high logging tier,"Low-carb, healthy",ApoB,-3.417315931120328,0.005060826840634134,632
+high logging tier,"Low-carb, healthy",LDL-C,-4.507885637953706,0.17065420560360933,165
+high logging tier,"Low-carb, healthy",Triglycerides,-5.9053036130667635,0.00019554998841787217,632
+high logging tier,"Low-carb, healthy",Fasting insulin,-15.17256942400904,4.579014129993502e-10,632
+high logging tier,"Low-carb, healthy",CGM mean glucose,-2.3037450371439263,6.881996434706269e-15,632
+high logging tier,"Low-carb, healthy",hsCRP,-12.43551770920962,0.22465147578101574,118
+high logging tier,"Low-carb, unhealthy",ApoB,7.720460588280957,3.000368177833933e-10,632
+high logging tier,"Low-carb, unhealthy",LDL-C,12.091091822355281,0.00035144479986534797,165
+high logging tier,"Low-carb, unhealthy",Triglycerides,4.215781647624567,0.010566026172319392,632
+high logging tier,"Low-carb, unhealthy",Fasting insulin,9.291515698902813,0.0005852376156269838,632
+high logging tier,"Low-carb, unhealthy",CGM mean glucose,0.07489201591566541,0.813371312659785,632
+high logging tier,"Low-carb, unhealthy",hsCRP,11.781371686705285,0.38342639273473045,118
+high logging tier,Ultra-processed share,ApoB,2.1807148871963733,0.08553216136924371,632
+high logging tier,Ultra-processed share,LDL-C,2.432993700957624,0.5127507778814848,165
+high logging tier,Ultra-processed share,Triglycerides,5.471617055593029,0.0031703183224941053,632
+high logging tier,Ultra-processed share,Fasting insulin,13.814081362192027,6.008582040004989e-06,632
+high logging tier,Ultra-processed share,CGM mean glucose,1.7900182776863005,1.5370566424197395e-06,632
+high logging tier,Ultra-processed share,hsCRP,29.408949402801966,0.05200606716510977,118
+high logging tier,Inflammatory index (EDIP),ApoB,3.589380383457197,0.0027042069547753922,632
+high logging tier,Inflammatory index (EDIP),LDL-C,4.689661612574909,0.05774564043511797,165
+high logging tier,Inflammatory index (EDIP),Triglycerides,3.751554836187495,0.016667653368031773,632
+high logging tier,Inflammatory index (EDIP),Fasting insulin,11.067313716423428,2.3789642675692295e-05,632
+high logging tier,Inflammatory index (EDIP),CGM mean glucose,0.663924700009261,0.019033060625329515,632
+high logging tier,Inflammatory index (EDIP),hsCRP,21.600384617393203,0.11815990818318559,118
+high logging tier,Hyperinsulinemia index (EDIH),ApoB,3.7790533011498866,0.010574749547028943,632
+high logging tier,Hyperinsulinemia index (EDIH),LDL-C,6.159673054336508,0.0313247089820328,165
+high logging tier,Hyperinsulinemia index (EDIH),Triglycerides,1.5490487244565116,0.3305118275424832,632
+high logging tier,Hyperinsulinemia index (EDIH),Fasting insulin,7.614303034078375,0.0016298830641995339,632
+high logging tier,Hyperinsulinemia index (EDIH),CGM mean glucose,0.06915012143720389,0.8138021449921731,632
+high logging tier,Hyperinsulinemia index (EDIH),hsCRP,24.03438799419233,0.04565144709445124,118
+high logging tier,Fiber density,ApoB,-6.829485743933915,3.0200565544523816e-07,632
+high logging tier,Fiber density,LDL-C,-9.691146378335986,0.0004983385599172394,165
+high logging tier,Fiber density,Triglycerides,-5.700597368209159,0.0006065139707298759,632
+high logging tier,Fiber density,Fasting insulin,-12.315719431155742,2.643416468259358e-06,632
+high logging tier,Fiber density,CGM mean glucose,-1.8045023430877194,9.069638056464652e-08,632
+high logging tier,Fiber density,hsCRP,-16.296796308219186,0.3301217181310413,118
+low logging tier,Mediterranean,ApoB,-1.3143511869037923,0.09736520342853903,1239
+low logging tier,Mediterranean,LDL-C,-0.2974845573333482,0.9098635722692947,249
+low logging tier,Mediterranean,Triglycerides,-5.000818341277196,2.4464862404431333e-05,1239
+low logging tier,Mediterranean,Fasting insulin,-7.046093473887694,0.00010029488792400849,1239
+low logging tier,Mediterranean,CGM mean glucose,-0.9761010801000225,2.5246674392893247e-05,1239
+low logging tier,Mediterranean,hsCRP,-21.58496188457744,0.0008168978423317864,174
+low logging tier,AHEI-2010,ApoB,-1.5624781855181737,0.046297067084302826,1239
+low logging tier,AHEI-2010,LDL-C,0.3069985892481668,0.9073397030439814,249
+low logging tier,AHEI-2010,Triglycerides,-3.1151348964170893,0.010032504879178174,1239
+low logging tier,AHEI-2010,Fasting insulin,-6.548793974383997,0.00045866422414284216,1239
+low logging tier,AHEI-2010,CGM mean glucose,-0.7960426725256156,0.0010681138782559587,1239
+low logging tier,AHEI-2010,hsCRP,-17.82154577529468,0.003111234665018796,174
+low logging tier,HEI-2020,ApoB,-1.43047273147819,0.07258142048571231,1239
+low logging tier,HEI-2020,LDL-C,0.09139225767344783,0.9725300553454552,249
+low logging tier,HEI-2020,Triglycerides,-0.13550607815180626,0.9084982988467162,1239
+low logging tier,HEI-2020,Fasting insulin,-2.9008581311798025,0.14122421897846524,1239
+low logging tier,HEI-2020,CGM mean glucose,-0.06181007581798781,0.7993026344681793,1239
+low logging tier,HEI-2020,hsCRP,-7.049227611867934,0.26275328247261986,174
+low logging tier,DASH,ApoB,-1.998545885400702,0.011556508432625729,1239
+low logging tier,DASH,LDL-C,-0.3104895204974838,0.9039981417132886,249
+low logging tier,DASH,Triglycerides,-4.29160323884291,0.0007230967845227153,1239
+low logging tier,DASH,Fasting insulin,-7.893858227418448,5.021900556937571e-05,1239
+low logging tier,DASH,CGM mean glucose,-0.9962540979242931,5.0134560698114e-05,1239
+low logging tier,DASH,hsCRP,-9.313070905579593,0.21946421234727598,174
+low logging tier,Planetary health (PHDI),ApoB,-2.599948370542208,0.0007545747688559785,1239
+low logging tier,Planetary health (PHDI),LDL-C,-3.271633082716491,0.10469534984707002,249
+low logging tier,Planetary health (PHDI),Triglycerides,-2.810376467916157,0.01752773374033307,1239
+low logging tier,Planetary health (PHDI),Fasting insulin,-5.287196427090436,0.004010806233910308,1239
+low logging tier,Planetary health (PHDI),CGM mean glucose,-0.8709102786474148,0.0001698688270602462,1239
+low logging tier,Planetary health (PHDI),hsCRP,-15.60678688036161,0.007703351949911354,174
+low logging tier,Plant-based (PDI),ApoB,-3.354438783502559,2.3840973671429936e-05,1239
+low logging tier,Plant-based (PDI),LDL-C,0.7826482212225159,0.7801077291929408,249
+low logging tier,Plant-based (PDI),Triglycerides,-0.9645785562422446,0.42883935580190635,1239
+low logging tier,Plant-based (PDI),Fasting insulin,-2.352954343110966,0.20698521827317462,1239
+low logging tier,Plant-based (PDI),CGM mean glucose,0.2635942133207436,0.2920490270892927,1239
+low logging tier,Plant-based (PDI),hsCRP,-15.55440364713489,0.025052897361930733,174
+low logging tier,Healthful plant-based (hPDI),ApoB,-1.4635394096279413,0.07339473172937828,1239
+low logging tier,Healthful plant-based (hPDI),LDL-C,1.1468947061326276,0.6520190417579362,249
+low logging tier,Healthful plant-based (hPDI),Triglycerides,-5.176508396987728,2.0804626047503785e-05,1239
+low logging tier,Healthful plant-based (hPDI),Fasting insulin,-8.998835084541994,2.8228253675914472e-06,1239
+low logging tier,Healthful plant-based (hPDI),CGM mean glucose,-1.7263294858266818,1.3292164358379775e-13,1239
+low logging tier,Healthful plant-based (hPDI),hsCRP,-7.350334036036415,0.3191312937556938,174
+low logging tier,Unhealthful plant-based (uPDI),ApoB,-1.180849251688798,0.14331220553386784,1239
+low logging tier,Unhealthful plant-based (uPDI),LDL-C,-2.3206982245910837,0.3540328643286397,249
+low logging tier,Unhealthful plant-based (uPDI),Triglycerides,4.056719802537145,0.0011943094961535323,1239
+low logging tier,Unhealthful plant-based (uPDI),Fasting insulin,7.219413062030398,0.00016046176093724112,1239
+low logging tier,Unhealthful plant-based (uPDI),CGM mean glucose,1.4460260140458416,2.4947555004675574e-10,1239
+low logging tier,Unhealthful plant-based (uPDI),hsCRP,6.1895804390909035,0.4546989479946494,174
+low logging tier,"Low-carb, overall",ApoB,3.454590940415244,1.3363330677051261e-05,1239
+low logging tier,"Low-carb, overall",LDL-C,1.2590161925756718,0.6542632493530325,249
+low logging tier,"Low-carb, overall",Triglycerides,-2.0421409479495622,0.09463079215022231,1239
+low logging tier,"Low-carb, overall",Fasting insulin,-1.6889806856173522,0.356932397049621,1239
+low logging tier,"Low-carb, overall",CGM mean glucose,-1.7754028858971225,7.387763822649338e-14,1239
+low logging tier,"Low-carb, overall",hsCRP,16.513880951077084,0.07379375493964191,174
+low logging tier,"Low-carb, animal",ApoB,3.641170074979044,3.948359904767843e-06,1239
+low logging tier,"Low-carb, animal",LDL-C,1.212927187269642,0.665538551534355,249
+low logging tier,"Low-carb, animal",Triglycerides,-0.21877553874301725,0.8608823867103502,1239
+low logging tier,"Low-carb, animal",Fasting insulin,0.3995820063216371,0.8311569746569979,1239
+low logging tier,"Low-carb, animal",CGM mean glucose,-1.1274987754292738,2.6231262932731206e-06,1239
+low logging tier,"Low-carb, animal",hsCRP,22.685132376633078,0.012409750699314114,174
+low logging tier,"Low-carb, plant",ApoB,0.3356214338527508,0.6765851844450961,1239
+low logging tier,"Low-carb, plant",LDL-C,1.4728318444329034,0.5886324690919609,249
+low logging tier,"Low-carb, plant",Triglycerides,-4.486241176418616,0.00020914751939281768,1239
+low logging tier,"Low-carb, plant",Fasting insulin,-4.721435142409675,0.012535806463128709,1239
+low logging tier,"Low-carb, plant",CGM mean glucose,-1.8181431019056902,3.8525740656604346e-16,1239
+low logging tier,"Low-carb, plant",hsCRP,-8.805477064884741,0.27177036308551583,174
+low logging tier,"Low-carb, healthy",ApoB,-0.5567521283374504,0.49066762805519715,1239
+low logging tier,"Low-carb, healthy",LDL-C,0.6272471190545303,0.81669363154671,249
+low logging tier,"Low-carb, healthy",Triglycerides,-4.689313263652096,0.00014302662244333533,1239
+low logging tier,"Low-carb, healthy",Fasting insulin,-6.493440016368709,0.0007970302777016808,1239
+low logging tier,"Low-carb, healthy",CGM mean glucose,-1.9097428294322327,2.383138191284489e-16,1239
+low logging tier,"Low-carb, healthy",hsCRP,-13.019738221585229,0.08998716813363962,174
+low logging tier,"Low-carb, unhealthy",ApoB,3.0561957668484183,0.00017506529839614882,1239
+low logging tier,"Low-carb, unhealthy",LDL-C,-0.2535472586632892,0.92638886534736,249
+low logging tier,"Low-carb, unhealthy",Triglycerides,2.3208467593462103,0.07656158152208126,1239
+low logging tier,"Low-carb, unhealthy",Fasting insulin,3.8721400513928046,0.05359466459352637,1239
+low logging tier,"Low-carb, unhealthy",CGM mean glucose,-0.2294258114786345,0.3634242529470857,1239
+low logging tier,"Low-carb, unhealthy",hsCRP,27.416642841493697,0.0021247870610944675,174
+low logging tier,Ultra-processed share,ApoB,0.8467316364997117,0.30776383955807496,1239
+low logging tier,Ultra-processed share,LDL-C,-0.47136114228737824,0.8353313428575178,249
+low logging tier,Ultra-processed share,Triglycerides,2.085252106253165,0.09028216796964782,1239
+low logging tier,Ultra-processed share,Fasting insulin,3.400739203545996,0.09408246160206817,1239
+low logging tier,Ultra-processed share,CGM mean glucose,1.2596904514770983,1.220868157086163e-06,1239
+low logging tier,Ultra-processed share,hsCRP,3.8836248755163894,0.5603195385890425,174
+low logging tier,Inflammatory index (EDIP),ApoB,1.4164193902686435,0.09788539049252776,1239
+low logging tier,Inflammatory index (EDIP),LDL-C,-2.0621296043220667,0.39097440707653985,249
+low logging tier,Inflammatory index (EDIP),Triglycerides,6.0020828478672,2.787227902659356e-05,1239
+low logging tier,Inflammatory index (EDIP),Fasting insulin,8.981210415796156,0.00010332940094915532,1239
+low logging tier,Inflammatory index (EDIP),CGM mean glucose,1.70823227699546,6.889358506158373e-10,1239
+low logging tier,Inflammatory index (EDIP),hsCRP,19.95198680874799,0.03838704948990399,174
+low logging tier,Hyperinsulinemia index (EDIH),ApoB,3.1589698108384994,0.0005134472417837947,1239
+low logging tier,Hyperinsulinemia index (EDIH),LDL-C,0.48168450664307727,0.8797437911980073,249
+low logging tier,Hyperinsulinemia index (EDIH),Triglycerides,3.204341150803373,0.03395980963483774,1239
+low logging tier,Hyperinsulinemia index (EDIH),Fasting insulin,4.801582990170303,0.05345376442873948,1239
+low logging tier,Hyperinsulinemia index (EDIH),CGM mean glucose,0.9704713987321583,0.0027253464455644677,1239
+low logging tier,Hyperinsulinemia index (EDIH),hsCRP,12.832008624860734,0.12959143846650675,174
+low logging tier,Fiber density,ApoB,-2.6363289778889936,0.0026087351268021244,1239
+low logging tier,Fiber density,LDL-C,-0.7018881629424811,0.7775992094848966,249
+low logging tier,Fiber density,Triglycerides,-3.419157444585153,0.008586769343608885,1239
+low logging tier,Fiber density,Fasting insulin,-4.315603585466803,0.03634992091031383,1239
+low logging tier,Fiber density,CGM mean glucose,-1.3169571167155851,1.6452529261422563e-06,1239
+low logging tier,Fiber density,hsCRP,-22.308134368294233,0.0010312340762290255,174
+>=28 logged days,Mediterranean,ApoB,-2.634619263163657,6.517677384961651e-05,1815
+>=28 logged days,Mediterranean,LDL-C,-3.643029374072867,0.07037793422926117,424
+>=28 logged days,Mediterranean,Triglycerides,-6.577946693844808,1.0406193794710205e-13,1815
+>=28 logged days,Mediterranean,Fasting insulin,-8.574332598293992,5.444652371102869e-09,1815
+>=28 logged days,Mediterranean,CGM mean glucose,-0.8642184266629158,3.659826797330407e-06,1815
+>=28 logged days,Mediterranean,hsCRP,-25.326815691569777,4.708896298731831e-06,304
+>=28 logged days,AHEI-2010,ApoB,-3.650878062342173,2.2802384776907535e-07,1815
+>=28 logged days,AHEI-2010,LDL-C,-3.4897149650904424,0.08311200138583351,424
+>=28 logged days,AHEI-2010,Triglycerides,-5.0699044858044715,1.6044348280782732e-07,1815
+>=28 logged days,AHEI-2010,Fasting insulin,-7.4308691797517525,2.064166866020066e-06,1815
+>=28 logged days,AHEI-2010,CGM mean glucose,-0.5562361643604277,0.005478052679210111,1815
+>=28 logged days,AHEI-2010,hsCRP,-19.563936916021248,0.00043097330133777686,304
+>=28 logged days,HEI-2020,ApoB,-2.431815202066531,0.0012345403867867015,1815
+>=28 logged days,HEI-2020,LDL-C,-2.0624316102647526,0.32260527940546124,424
+>=28 logged days,HEI-2020,Triglycerides,-2.223044817610713,0.021436087030709688,1815
+>=28 logged days,HEI-2020,Fasting insulin,-0.965739785383164,0.5627287529976888,1815
+>=28 logged days,HEI-2020,CGM mean glucose,0.290501144777096,0.12610231875030392,1815
+>=28 logged days,HEI-2020,hsCRP,-10.388655389490381,0.04925507041031921,304
+>=28 logged days,DASH,ApoB,-3.505843826124277,1.6612906005242782e-07,1815
+>=28 logged days,DASH,LDL-C,-3.771188790799826,0.06663333975256135,424
+>=28 logged days,DASH,Triglycerides,-6.017120313950514,4.5561209566288105e-10,1815
+>=28 logged days,DASH,Fasting insulin,-8.709903665395629,8.161246836462109e-09,1815
+>=28 logged days,DASH,CGM mean glucose,-0.9667335330953648,4.571400506214025e-07,1815
+>=28 logged days,DASH,hsCRP,-17.87108533103418,0.002010924337274411,304
+>=28 logged days,Planetary health (PHDI),ApoB,-4.274645678398954,6.68684751125889e-10,1815
+>=28 logged days,Planetary health (PHDI),LDL-C,-5.48391498989055,0.0012613659965632004,424
+>=28 logged days,Planetary health (PHDI),Triglycerides,-4.009912334959125,2.6872761097078217e-05,1815
+>=28 logged days,Planetary health (PHDI),Fasting insulin,-8.253555243452112,7.429386213803563e-08,1815
+>=28 logged days,Planetary health (PHDI),CGM mean glucose,-0.77791985984814,0.00010480671470283972,1815
+>=28 logged days,Planetary health (PHDI),hsCRP,-17.121751306317307,0.0015527485700786371,304
+>=28 logged days,Plant-based (PDI),ApoB,-4.564252373706054,3.6175523416362207e-11,1815
+>=28 logged days,Plant-based (PDI),LDL-C,-5.722992528365182,0.005993860101049787,424
+>=28 logged days,Plant-based (PDI),Triglycerides,-1.0853769635379678,0.26666943917017305,1815
+>=28 logged days,Plant-based (PDI),Fasting insulin,-1.7662843672286073,0.25661570057164884,1815
+>=28 logged days,Plant-based (PDI),CGM mean glucose,0.5756932638125107,0.003049539926979421,1815
+>=28 logged days,Plant-based (PDI),hsCRP,-12.486566207784378,0.026124148298223855,304
+>=28 logged days,Healthful plant-based (hPDI),ApoB,-2.039512126212415,0.002788071272561778,1815
+>=28 logged days,Healthful plant-based (hPDI),LDL-C,-2.0593600558530625,0.306011229892285,424
+>=28 logged days,Healthful plant-based (hPDI),Triglycerides,-6.041880110029368,4.387429738085897e-11,1815
+>=28 logged days,Healthful plant-based (hPDI),Fasting insulin,-13.413050724774735,5.974027744652661e-22,1815
+>=28 logged days,Healthful plant-based (hPDI),CGM mean glucose,-1.9724600776145422,1.287545762791769e-26,1815
+>=28 logged days,Healthful plant-based (hPDI),hsCRP,-17.280184124096237,0.003359750449560234,304
+>=28 logged days,Unhealthful plant-based (uPDI),ApoB,-1.2467805165176458,0.0668880701012285,1815
+>=28 logged days,Unhealthful plant-based (uPDI),LDL-C,-2.3244803238666805,0.2478697388773795,424
+>=28 logged days,Unhealthful plant-based (uPDI),Triglycerides,6.225253415459292,3.0718059839020474e-10,1815
+>=28 logged days,Unhealthful plant-based (uPDI),Fasting insulin,8.953836047116923,6.268820427754292e-09,1815
+>=28 logged days,Unhealthful plant-based (uPDI),CGM mean glucose,1.604050532980139,4.5763721205889775e-17,1815
+>=28 logged days,Unhealthful plant-based (uPDI),hsCRP,20.720567606590762,0.0034353748872364767,304
+>=28 logged days,"Low-carb, overall",ApoB,4.499490650261677,1.5309267385950285e-10,1815
+>=28 logged days,"Low-carb, overall",LDL-C,3.4699626660536182,0.09538782492759407,424
+>=28 logged days,"Low-carb, overall",Triglycerides,-1.49891257642156,0.12702424394345185,1815
+>=28 logged days,"Low-carb, overall",Fasting insulin,-3.4987828406556503,0.024117850733459668,1815
+>=28 logged days,"Low-carb, overall",CGM mean glucose,-1.7968702364986768,6.386267325972071e-22,1815
+>=28 logged days,"Low-carb, overall",hsCRP,7.4496830385093205,0.2713757864824349,304
+>=28 logged days,"Low-carb, animal",ApoB,5.69346241730986,7.671037018626991e-16,1815
+>=28 logged days,"Low-carb, animal",LDL-C,6.362970295256105,0.0026836823080115878,424
+>=28 logged days,"Low-carb, animal",Triglycerides,1.0802570727654484,0.2831514719449483,1815
+>=28 logged days,"Low-carb, animal",Fasting insulin,1.8274772948754219,0.25198177512994735,1815
+>=28 logged days,"Low-carb, animal",CGM mean glucose,-0.9692482391118773,5.145361139389163e-07,1815
+>=28 logged days,"Low-carb, animal",hsCRP,16.12721221768743,0.018316995223902757,304
+>=28 logged days,"Low-carb, plant",ApoB,-1.1234386338062308,0.09705565738178618,1815
+>=28 logged days,"Low-carb, plant",LDL-C,-1.9296817075484967,0.3204892717764972,424
+>=28 logged days,"Low-carb, plant",Triglycerides,-5.237354367430896,1.9780563373368722e-08,1815
+>=28 logged days,"Low-carb, plant",Fasting insulin,-10.436934644974414,1.2059399289363817e-12,1815
+>=28 logged days,"Low-carb, plant",CGM mean glucose,-2.0883556728015407,3.694599708731974e-32,1815
+>=28 logged days,"Low-carb, plant",hsCRP,-10.62690106211545,0.06029025948559024,304
+>=28 logged days,"Low-carb, healthy",ApoB,-2.1686203466422853,0.0015660301895589063,1815
+>=28 logged days,"Low-carb, healthy",LDL-C,-2.824364101161464,0.1549273154805326,424
+>=28 logged days,"Low-carb, healthy",Triglycerides,-5.728917782786368,1.1542321706326867e-09,1815
+>=28 logged days,"Low-carb, healthy",Fasting insulin,-12.058717894662479,1.65387399378219e-16,1815
+>=28 logged days,"Low-carb, healthy",CGM mean glucose,-2.1908666927810287,2.2720825990202394e-32,1815
+>=28 logged days,"Low-carb, healthy",hsCRP,-16.064243873132256,0.004652446840778825,304
+>=28 logged days,"Low-carb, unhealthy",ApoB,5.488751331804153,5.603131046115336e-15,1815
+>=28 logged days,"Low-carb, unhealthy",LDL-C,6.139808319821597,0.0020703435726872606,424
+>=28 logged days,"Low-carb, unhealthy",Triglycerides,4.090479478027163,5.0693848619874103e-05,1815
+>=28 logged days,"Low-carb, unhealthy",Fasting insulin,7.0459616743909095,1.3200115530159882e-05,1815
+>=28 logged days,"Low-carb, unhealthy",CGM mean glucose,-0.0008663118502170164,0.9964954983830909,1815
+>=28 logged days,"Low-carb, unhealthy",hsCRP,24.947125041492995,0.0004112665361712358,304
+>=28 logged days,Ultra-processed share,ApoB,1.1748678369628323,0.0960364988514463,1815
+>=28 logged days,Ultra-processed share,LDL-C,1.1008932247500667,0.5584394947646032,424
+>=28 logged days,Ultra-processed share,Triglycerides,3.269086346597149,0.0014733803221827386,1815
+>=28 logged days,Ultra-processed share,Fasting insulin,7.065690352107893,2.8717888710292433e-05,1815
+>=28 logged days,Ultra-processed share,CGM mean glucose,1.4488340314528898,9.337782475298062e-12,1815
+>=28 logged days,Ultra-processed share,hsCRP,11.925586936306459,0.06902660021914317,304
+>=28 logged days,Inflammatory index (EDIP),ApoB,2.746632821135961,0.00010416080648717273,1815
+>=28 logged days,Inflammatory index (EDIP),LDL-C,3.0339090956098715,0.0666166514063219,424
+>=28 logged days,Inflammatory index (EDIP),Triglycerides,5.562333793170566,5.2388652757154435e-08,1815
+>=28 logged days,Inflammatory index (EDIP),Fasting insulin,10.973085090636175,2.219866596047205e-11,1815
+>=28 logged days,Inflammatory index (EDIP),CGM mean glucose,1.3868882094558046,1.1616042700961626e-12,1815
+>=28 logged days,Inflammatory index (EDIP),hsCRP,21.326464037888186,0.0011680141299132381,304
+>=28 logged days,Hyperinsulinemia index (EDIH),ApoB,3.836788662262734,8.188652126826059e-06,1815
+>=28 logged days,Hyperinsulinemia index (EDIH),LDL-C,4.5358945720697506,0.01674702602324812,424
+>=28 logged days,Hyperinsulinemia index (EDIH),Triglycerides,3.3892029950471425,0.002612313444358549,1815
+>=28 logged days,Hyperinsulinemia index (EDIH),Fasting insulin,7.82515142820759,4.569534623109988e-06,1815
+>=28 logged days,Hyperinsulinemia index (EDIH),CGM mean glucose,0.7293555709665185,0.0017139368325252546,1815
+>=28 logged days,Hyperinsulinemia index (EDIH),hsCRP,19.391470226044902,0.002471773687079807,304
+>=28 logged days,Fiber density,ApoB,-4.788910464110657,3.9062535672356244e-10,1815
+>=28 logged days,Fiber density,LDL-C,-5.132856007984074,0.002282612744242456,424
+>=28 logged days,Fiber density,Triglycerides,-5.317509099643175,2.723268906465556e-08,1815
+>=28 logged days,Fiber density,Fasting insulin,-8.656833128542274,7.632091919360963e-08,1815
+>=28 logged days,Fiber density,CGM mean glucose,-1.6134326712695781,3.65097178667459e-14,1815
+>=28 logged days,Fiber density,hsCRP,-19.48332399191412,0.0017268457098352842,304

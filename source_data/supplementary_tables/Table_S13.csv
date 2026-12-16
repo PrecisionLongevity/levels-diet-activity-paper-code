@@ -1,0 +1,65 @@
+status,level,label,n_items,pct_agreement,kappa,kappa_lo,kappa_hi,table,category,n_agent,n_rule,n_both,positive_agreement_pct,kappa_one_vs_rest,agent_category,rule_category
+Coded by a large language model,29 groups (+ unclassified),all items,300,82,0.8093,0.7612,0.8543,overall,,,,,,,,
+Coded by a large language model,"Category (whole plant, animal, refined or processed, other, unclassified)",all items,300,84,0.7783,0.7191,0.8322,overall,,,,,,,,
+Coded by a large language model,"Category, one vs rest",Whole plant,300,91.6667,0.7661,0.6744,0.8463,overall,,,,,,,,
+Coded by a large language model,"Category, one vs rest",Animal,300,94.3333,0.8796,0.821,0.9339,overall,,,,,,,,
+Coded by a large language model,"Category, one vs rest",Refined or processed,300,89.3333,0.7274,0.6359,0.8121,overall,,,,,,,,
+Coded by a large language model,"Category, one vs rest",Other,300,95.6667,0.7628,0.6201,0.8748,overall,,,,,,,,
+Coded by a large language model,"Category, one vs rest",Unclassified,300,97,0.2969,-0.0101,0.6082,overall,,,,,,,,
+Coded by a large language model,"29 groups (+ unclassified), weighted by item energy",all items,300,98.516,,,,overall,,,,,,,,
+Coded by a large language model,"Category, weighted by item energy",all items,300,98.5786,,,,overall,,,,,,,,
+Coded by a large language model,"group, one vs rest",added fats & oils,,,,,,by group,Other,3,3,3,100,1,,
+Coded by a large language model,"group, one vs rest",alcohol,,,,,,by group,Other,1,2,1,66.6667,0.6652,,
+Coded by a large language model,"group, one vs rest",avocado & olives,,,,,,by group,Whole plant,3,3,3,100,1,,
+Coded by a large language model,"group, one vs rest",cheese,,,,,,by group,Animal,17,18,16,91.4286,0.909,,
+Coded by a large language model,"group, one vs rest","coffee, tea & unsweetened drinks",,,,,,by group,Other,3,3,3,100,1,,
+Coded by a large language model,"group, one vs rest","condiments, sauces & seasonings",,,,,,by group,Other,6,10,5,62.5,0.6154,,
+Coded by a large language model,"group, one vs rest",cream & butter,,,,,,by group,Animal,5,9,5,71.4286,0.708,,
+Coded by a large language model,"group, one vs rest",eggs,,,,,,by group,Animal,8,8,8,100,1,,
+Coded by a large language model,"group, one vs rest",fish & seafood,,,,,,by group,Animal,12,11,11,95.6522,0.9548,,
+Coded by a large language model,"group, one vs rest",fruit,,,,,,by group,Whole plant,7,6,6,92.3077,0.9214,,
+Coded by a large language model,"group, one vs rest",fruit juice,,,,,,by group,Refined or processed,0,1,0,0,0,,
+Coded by a large language model,"group, one vs rest",legumes,,,,,,by group,Whole plant,7,4,4,72.7273,0.7226,,
+Coded by a large language model,"group, one vs rest",milk & yogurt,,,,,,by group,Animal,8,10,8,88.8889,0.8855,,
+Coded by a large language model,"group, one vs rest",mixed dishes,,,,,,by group,Refined or processed,36,35,25,70.4225,0.6645,,
+Coded by a large language model,"group, one vs rest",nuts & seeds,,,,,,by group,Whole plant,28,28,22,78.5714,0.7637,,
+Coded by a large language model,"group, one vs rest",other / unclassified,,,,,,by group,Unclassified,3,10,2,30.7692,0.2969,,
+Coded by a large language model,"group, one vs rest",plant milks,,,,,,by group,Other,4,1,1,40,0.3968,,
+Coded by a large language model,"group, one vs rest",potatoes,,,,,,by group,Refined or processed,5,5,5,100,1,,
+Coded by a large language model,"group, one vs rest",poultry,,,,,,by group,Animal,24,25,21,85.7143,0.8444,,
+Coded by a large language model,"group, one vs rest",processed meat,,,,,,by group,Animal,14,13,12,88.8889,0.8837,,
+Coded by a large language model,"group, one vs rest",protein supplements,,,,,,by group,Other,14,11,11,88,0.8749,,
+Coded by a large language model,"group, one vs rest",red meat,,,,,,by group,Animal,22,23,22,97.7778,0.976,,
+Coded by a large language model,"group, one vs rest",refined grains,,,,,,by group,Refined or processed,12,11,10,86.9565,0.8644,,
+Coded by a large language model,"group, one vs rest",savory snacks,,,,,,by group,Refined or processed,10,6,5,62.5,0.6154,,
+Coded by a large language model,"group, one vs rest",soy foods,,,,,,by group,Whole plant,3,3,2,66.6667,0.6633,,
+Coded by a large language model,"group, one vs rest",starchy vegetables,,,,,,by group,Whole plant,6,5,5,90.9091,0.9074,,
+Coded by a large language model,"group, one vs rest",sugary drinks,,,,,,by group,Refined or processed,2,0,0,0,0,,
+Coded by a large language model,"group, one vs rest",sweets & added sugars,,,,,,by group,Refined or processed,18,19,16,86.4865,0.856,,
+Coded by a large language model,"group, one vs rest",vegetables,,,,,,by group,Whole plant,11,8,7,73.6842,0.7285,,
+Coded by a large language model,"group, one vs rest",whole grains,,,,,,by group,Whole plant,8,9,7,82.3529,0.8184,,
+Coded by a large language model,,,105,,,,,"category confusion (rows agent, columns rule)",,,,,,,Animal,Animal
+Coded by a large language model,,,0,,,,,"category confusion (rows agent, columns rule)",,,,,,,Animal,Other
+Coded by a large language model,,,4,,,,,"category confusion (rows agent, columns rule)",,,,,,,Animal,Refined or processed
+Coded by a large language model,,,1,,,,,"category confusion (rows agent, columns rule)",,,,,,,Animal,Unclassified
+Coded by a large language model,,,0,,,,,"category confusion (rows agent, columns rule)",,,,,,,Animal,Whole plant
+Coded by a large language model,,,2,,,,,"category confusion (rows agent, columns rule)",,,,,,,Other,Animal
+Coded by a large language model,,,24,,,,,"category confusion (rows agent, columns rule)",,,,,,,Other,Other
+Coded by a large language model,,,2,,,,,"category confusion (rows agent, columns rule)",,,,,,,Other,Refined or processed
+Coded by a large language model,,,0,,,,,"category confusion (rows agent, columns rule)",,,,,,,Other,Unclassified
+Coded by a large language model,,,3,,,,,"category confusion (rows agent, columns rule)",,,,,,,Other,Whole plant
+Coded by a large language model,,,8,,,,,"category confusion (rows agent, columns rule)",,,,,,,Refined or processed,Animal
+Coded by a large language model,,,4,,,,,"category confusion (rows agent, columns rule)",,,,,,,Refined or processed,Other
+Coded by a large language model,,,64,,,,,"category confusion (rows agent, columns rule)",,,,,,,Refined or processed,Refined or processed
+Coded by a large language model,,,2,,,,,"category confusion (rows agent, columns rule)",,,,,,,Refined or processed,Unclassified
+Coded by a large language model,,,5,,,,,"category confusion (rows agent, columns rule)",,,,,,,Refined or processed,Whole plant
+Coded by a large language model,,,0,,,,,"category confusion (rows agent, columns rule)",,,,,,,Unclassified,Animal
+Coded by a large language model,,,0,,,,,"category confusion (rows agent, columns rule)",,,,,,,Unclassified,Other
+Coded by a large language model,,,0,,,,,"category confusion (rows agent, columns rule)",,,,,,,Unclassified,Refined or processed
+Coded by a large language model,,,2,,,,,"category confusion (rows agent, columns rule)",,,,,,,Unclassified,Unclassified
+Coded by a large language model,,,1,,,,,"category confusion (rows agent, columns rule)",,,,,,,Unclassified,Whole plant
+Coded by a large language model,,,2,,,,,"category confusion (rows agent, columns rule)",,,,,,,Whole plant,Animal
+Coded by a large language model,,,2,,,,,"category confusion (rows agent, columns rule)",,,,,,,Whole plant,Other
+Coded by a large language model,,,7,,,,,"category confusion (rows agent, columns rule)",,,,,,,Whole plant,Refined or processed
+Coded by a large language model,,,5,,,,,"category confusion (rows agent, columns rule)",,,,,,,Whole plant,Unclassified
+Coded by a large language model,,,57,,,,,"category confusion (rows agent, columns rule)",,,,,,,Whole plant,Whole plant

@@ -1,0 +1,5 @@
+axis,n_axis,cells_shown,people_in_shown_cells,weighted_r,weighted_slope_obs_on_model,weighted_rms_obs_minus_model,b_refined_in_place_of_whole_plant,b_animal_in_place_of_whole_plant,three_category_mean_pctE
+LIPO,2641,43,2569,0.862,1.0183,0.1233,0.0294,0.0988,86.2729
+IR,2641,43,2569,0.7933,0.9902,0.1331,0.0888,0.0658,86.2729
+GLY,2641,43,2569,0.8053,1.0202,0.129,0.0923,0.043,86.2729
+INFL,393,15,276,0.8715,1.2001,0.1436,0.1017,0.1117,85.1827

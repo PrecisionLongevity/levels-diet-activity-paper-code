@@ -1,0 +1,13 @@
+Exchange,Axis,Main analysis,Potatoes not fried counted as whole plant,All potatoes counted as whole plant,Starchy vegetables counted as refined or processed
+Whole plant in place of refined or processed,Lipoprotein,"−0.029 (−0.049, −0.010)","−0.028 (−0.047, −0.009)","−0.030 (−0.050, −0.009)","−0.029 (−0.048, −0.010)"
+Animal in place of refined or processed,Lipoprotein,"+0.069 (+0.050, +0.089)","+0.070 (+0.050, +0.089)","+0.069 (+0.049, +0.088)","+0.070 (+0.051, +0.089)"
+Animal in place of whole plant,Lipoprotein,"+0.099 (+0.080, +0.118)","+0.098 (+0.079, +0.117)","+0.098 (+0.079, +0.117)","+0.099 (+0.080, +0.118)"
+Whole plant in place of refined or processed,Insulin-triglyceride,"−0.089 (−0.107, −0.071)","−0.087 (−0.105, −0.069)","−0.086 (−0.106, −0.067)","−0.088 (−0.106, −0.070)"
+Animal in place of refined or processed,Insulin-triglyceride,"−0.023 (−0.041, −0.005)","−0.023 (−0.041, −0.005)","−0.024 (−0.042, −0.006)","−0.022 (−0.039, −0.004)"
+Animal in place of whole plant,Insulin-triglyceride,"+0.066 (+0.048, +0.083)","+0.064 (+0.047, +0.082)","+0.063 (+0.045, +0.080)","+0.066 (+0.048, +0.084)"
+Whole plant in place of refined or processed,Glycemic,"−0.092 (−0.111, −0.074)","−0.092 (−0.111, −0.073)","−0.093 (−0.113, −0.073)","−0.092 (−0.111, −0.073)"
+Animal in place of refined or processed,Glycemic,"−0.049 (−0.068, −0.030)","−0.050 (−0.069, −0.031)","−0.052 (−0.071, −0.033)","−0.049 (−0.067, −0.030)"
+Animal in place of whole plant,Glycemic,"+0.043 (+0.024, +0.062)","+0.042 (+0.023, +0.061)","+0.041 (+0.022, +0.060)","+0.044 (+0.025, +0.063)"
+Whole plant in place of refined or processed,Inflammatory,"−0.102 (−0.153, −0.050)","−0.102 (−0.154, −0.050)","−0.105 (−0.160, −0.051)","−0.101 (−0.152, −0.049)"
+Animal in place of refined or processed,Inflammatory,"+0.010 (−0.038, +0.058)","+0.009 (−0.039, +0.057)","+0.006 (−0.043, +0.056)","+0.012 (−0.036, +0.059)"
+Animal in place of whole plant,Inflammatory,"+0.112 (+0.066, +0.158)","+0.111 (+0.065, +0.157)","+0.112 (+0.065, +0.158)","+0.112 (+0.066, +0.159)"

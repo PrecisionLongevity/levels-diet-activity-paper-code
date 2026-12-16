@@ -1,0 +1,19 @@
+# Generated outputs and local data (never commit)
+outputs/
+data/
+
+# Python / environment caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local databases, credentials, and OS metadata
+*.duckdb
+*.duckdb.wal
+*.parquet
+.env
+.DS_Store

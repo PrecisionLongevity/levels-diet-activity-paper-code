@@ -1,0 +1,30 @@
+row,level,rule_groups,dictionary_groups,n,mean_pctE_rules,mean_pctE_dictionary,median_pctE_rules,median_pctE_dictionary,spearman_rho,pearson_r,mapping
+whole grains,group,whole grains,fg_whole_grains,2641,1.9038,2.0024,1.0849,1.3161,0.8221,0.8017,one to one
+refined grains,group,refined grains,fg_refined_grains,2641,4.3652,8.0055,3.6626,7.3798,0.7782,0.7494,one to one
+potatoes,group,potatoes,fg_potatoes,2641,1.4469,1.744,0.9667,1.4041,0.8007,0.7924,one to one
+fruit,group,fruit,fg_fruit,2641,3.1763,4.9956,2.6254,4.2886,0.8035,0.7444,one to one
+fruit juice,group,fruit juice,fg_fruit_juice,2641,0.4934,0.132,0,0,0.5839,0.2408,one to one
+vegetables + starchy vegetables,group,vegetables; starchy vegetables,fg_vegetables,2641,4.2891,12.7955,3.9326,12.4959,0.6533,0.621,combined or partial
+legumes + soy foods,group,legumes; soy foods,fg_legumes,2641,2.2378,2.3637,1.477,1.7001,0.8555,0.8673,combined or partial
+nuts & seeds,group,nuts & seeds,fg_nuts_seeds,2641,10.4491,6.9703,8.9516,5.9328,0.8637,0.8347,one to one
+avocado & olives + added fats & oils,group,avocado & olives; added fats & oils,fg_plant_oils_avocado,2641,4.6051,2.8836,3.6761,2.2806,0.8048,0.7601,combined or partial
+red meat,group,red meat,fg_red_meat,2641,8.3779,6.8202,6.8404,5.8689,0.8822,0.9063,one to one
+processed meat,group,processed meat,fg_processed_meat,2641,3.8835,3.6014,3.0395,2.9837,0.878,0.8719,one to one
+poultry,group,poultry,fg_poultry,2641,6.7076,6.2592,6.0611,5.8183,0.8407,0.8268,one to one
+fish & seafood,group,fish & seafood,fg_fish_seafood,2641,3.0851,2.7938,2.3875,2.2325,0.8816,0.8527,one to one
+eggs,group,eggs,fg_eggs,2641,5.1427,4.8548,4.4782,4.3167,0.8605,0.8365,one to one
+cheese + milk & yogurt,group,cheese; milk & yogurt,fg_dairy,2641,7.7481,8.0666,7.204,7.609,0.7772,0.7488,combined or partial
+cream & butter,group,cream & butter,fg_butter_animal_fat,2641,2.2162,0.8016,1.3101,0.3642,0.6071,0.6004,one to one
+sweets & added sugars,group,sweets & added sugars,fg_sweets_desserts,2641,5.6749,5.0818,4.6479,4.2186,0.8421,0.8029,one to one
+sugary drinks,group,sugary drinks,fg_sugary_drinks,2641,0.1835,0.2168,0,0,0.6286,0.8581,one to one
+savory snacks,group,savory snacks,fg_salty_snacks,2641,1.1661,0.6683,0.737,0.4228,0.7049,0.6238,one to one
+mixed dishes (dictionary: pizza + fast food only),group,mixed dishes,fg_pizza; fg_fast_food,2641,10.8355,2.0934,9.9547,1.6482,0.4959,0.4789,combined or partial
+alcohol,group,alcohol,fg_alcohol,2641,1.5649,1.3494,0.5197,0.4717,0.8971,0.9148,one to one
+"coffee, tea & unsweetened drinks",group,"coffee, tea & unsweetened drinks",fg_coffee_tea; fg_diet_drinks,2641,0.8203,2.1484,0.2979,1.2162,0.691,0.4968,combined or partial
+"condiments, sauces & seasonings",group,"condiments, sauces & seasonings",fg_condiments_sauces,2641,2.7934,2.7264,2.3857,2.486,0.4754,0.4089,one to one
+plant milks,group,plant milks,fg_plant_milk,2641,0.4647,0.4543,0,0,0.7524,0.5472,one to one
+protein supplements,group,protein supplements,fg_protein_supplements,2641,2.965,2.5839,1.485,1.3281,0.809,0.6989,one to one
+unclassified / unmapped,group,(unclassified energy),fg_unmapped,2641,3.4039,6.789,2.483,4.7315,0.3055,0.2127,combined or partial
+"Whole plant (category, approximate)",category,vegetables; fruit; legumes; nuts & seeds; whole grains; avocado & olives; soy foods; starchy vegetables,fg_whole_grains; fg_fruit; fg_vegetables; fg_legumes; fg_nuts_seeds,2641,24.9463,29.1276,23.5706,28.661,0.8126,0.8107,combined or partial
+"Animal (category, approximate)",category,red meat; processed meat; poultry; eggs; fish & seafood; cheese; cream & butter; milk & yogurt,fg_red_meat; fg_processed_meat; fg_poultry; fg_fish_seafood; fg_eggs; fg_dairy; fg_butter_animal_fat,2641,37.161,33.1976,35.9951,32.7042,0.8175,0.8253,combined or partial
+"Refined or processed (category, approximate)",category,refined grains; sweets & added sugars; sugary drinks; fruit juice; savory snacks; potatoes; mixed dishes,fg_refined_grains; fg_potatoes; fg_sweets_desserts; fg_sugary_drinks; fg_fruit_juice; fg_salty_snacks; fg_pizza; fg_fast_food,2641,24.1655,17.9418,23.2942,17.1392,0.843,0.8412,combined or partial

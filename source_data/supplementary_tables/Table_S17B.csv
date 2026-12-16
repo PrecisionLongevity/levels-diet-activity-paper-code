@@ -1,0 +1,10 @@
+Sample,Logged fish variable,Spearman ρ with omega-3 index,P,n
+All participants with omega-3 index (not restricted to the analytic sample),fg_fish_seafood,0.291,0.0029,103
+All participants with omega-3 index (not restricted to the analytic sample),med_c_fish,0.163,0.1,103
+All participants with omega-3 index (not restricted to the analytic sample),ahei_n3_fish_srv,0.225,0.022,103
+All participants with omega-3 index (not restricted to the analytic sample),ahei_n3_fish_es,0.241,0.014,103
+All participants with omega-3 index (not restricted to the analytic sample),ahei_n3_oilyfish_srv,0.296,0.0024,103
+All participants with omega-3 index (not restricted to the analytic sample),ahei_n3_oilyfish_es,0.345,0.00036,103
+All participants with omega-3 index (not restricted to the analytic sample),es_share_fish_oily,0.348,0.00031,103
+Analytic sample with omega-3 index,fish & seafood share (29-group rules),0.379,0.00021,91
+All participants with omega-3 index (not restricted to the analytic sample),fish & seafood share (29-group rules),0.355,0.00023,103

@@ -1,0 +1,42 @@
+category,cohort_S_mean_pctE,nhanes_weighted_mean_pctE,panel,marker,exposure,cohort_2day_pct_mean,cohort_2day_p2_5,cohort_2day_p97_5,cohort_n,cohort_alldays_pct,nhanes_pct,nhanes_lo,nhanes_hi,nhanes_n,same_direction_2day,cohort_sample,model,within_pct,within_lo,within_hi,within_p,n_pairs,n_people,between_pct,between_lo,between_hi,between_p,between_n,between_significant,estimate,lo,hi,analysis,n,input_file,verified_in_S
+Whole plant,24.9463,12.2897,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Refined or processed,24.1655,59.3079,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Animal,37.161,19.9919,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Other,10.3232,8.4105,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Unclassified,3.4039,0.0,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,B,ApoB,Refined or processed in place of whole plant,0.6259,0.4649,0.7524,3308.0,0.8781,0.465,0.1391,0.792,10586.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,ApoB,Animal in place of whole plant,1.6373,1.4995,1.815,3308.0,2.7879,0.8106,0.4306,1.192,10586.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,ApoB,Animal in place of refined or processed,1.0051,0.7944,1.1738,3308.0,1.8932,0.344,0.038,0.6509,10586.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,LDL-C,Refined or processed in place of whole plant,0.2471,-0.2769,0.8144,1364.0,0.1872,0.1908,-0.1711,0.5541,10425.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,LDL-C,Animal in place of whole plant,1.5703,1.1663,2.031,1364.0,2.7875,0.7336,0.3139,1.1551,10425.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,LDL-C,Animal in place of refined or processed,1.32,0.8153,1.7789,1364.0,2.5954,0.5417,0.1886,0.8961,10425.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,HDL-C,Refined or processed in place of whole plant,-0.4132,-0.6461,-0.1147,1352.0,-0.891,-1.2793,-1.4712,-1.087,22120.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,HDL-C,Animal in place of whole plant,-0.0599,-0.3134,0.1888,1352.0,0.0018,-0.8246,-1.1061,-0.5423,22120.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,HDL-C,Animal in place of refined or processed,0.3548,0.044,0.6246,1352.0,0.9008,0.4606,0.2522,0.6694,22120.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,Triglycerides,Refined or processed in place of whole plant,1.643,1.3537,1.9335,3875.0,3.2446,2.7277,2.0611,3.3986,10581.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,Triglycerides,Animal in place of whole plant,1.364,1.0578,1.6207,3875.0,2.2734,2.4293,1.5939,3.2715,10581.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,Triglycerides,Animal in place of refined or processed,-0.2745,-0.5453,0.0333,3875.0,-0.9407,-0.2905,-0.8321,0.2541,10581.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,Fasting insulin,Refined or processed in place of whole plant,3.8667,3.4493,4.3186,3421.0,7.6627,4.5388,3.7415,5.3423,10541.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,Fasting insulin,Animal in place of whole plant,3.3268,2.9707,3.7384,3421.0,5.6584,5.1911,4.1157,6.2777,10541.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,Fasting insulin,Animal in place of refined or processed,-0.5198,-0.9441,-0.0416,3421.0,-1.8616,0.624,-0.1257,1.3792,10541.0,False,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,hsCRP,Refined or processed in place of whole plant,7.9853,5.9088,9.3543,683.0,15.602,5.5993,4.2775,6.9378,13584.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,hsCRP,Animal in place of whole plant,7.4914,5.9955,9.0833,683.0,12.2902,6.7127,4.8909,8.5661,13584.0,True,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,B,hsCRP,Animal in place of refined or processed,-0.4574,-1.4298,1.4124,683.0,-2.8648,1.0544,-0.1639,2.2875,13584.0,False,"NHANES-matched specification: all participants with the marker, no activity terms (not S)",,,,,,,,,,,,,,,,,,,,
+,,,C,ApoB,Animal in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,2.72,2.18,3.26,Main model (±90 d),2641.0,substitution_fairness_checks.csv,True
+,,,C,Fasting insulin,Refined or processed in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,6.52,5.21,7.85,Main model (±90 d),2641.0,substitution_fairness_checks.csv,True
+,,,C,ApoB,Animal in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,2.55,1.68,3.44,Before the draw only,1080.0,substitution_fairness_checks.csv,False
+,,,C,Fasting insulin,Refined or processed in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,6.21,4.36,8.08,Before the draw only,1080.0,substitution_fairness_checks.csv,False
+,,,C,ApoB,Animal in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,2.46,1.91,3.01,After the draw only,2471.0,substitution_fairness_checks.csv,False
+,,,C,Fasting insulin,Refined or processed in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,5.91,4.57,7.27,After the draw only,2471.0,substitution_fairness_checks.csv,False
+,,,C,ApoB,Animal in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,3.44,2.14,4.75,High,632.0,substitution_fairness_checks.csv,True
+,,,C,Fasting insulin,Refined or processed in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,8.21,5.31,11.19,High,632.0,substitution_fairness_checks.csv,True
+,,,C,ApoB,Animal in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,3.13,2.25,4.01,Medium,770.0,eTable30.md,True
+,,,C,Fasting insulin,Refined or processed in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,8.5,6.18,10.87,Medium,770.0,eTable30.md,True
+,,,C,ApoB,Animal in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,2.12,1.33,2.92,Low,1239.0,substitution_fairness_checks.csv,True
+,,,C,Fasting insulin,Refined or processed in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,4.21,2.26,6.2,Low,1239.0,substitution_fairness_checks.csv,True
+,,,C,ApoB,Animal in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,2.4228,1.4932,3.361,Lowest third,881.0,substitution_fairness_checks.csv,True
+,,,C,Fasting insulin,Refined or processed in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,6.2939,4.2625,8.365,Lowest third,881.0,substitution_fairness_checks.csv,True
+,,,C,ApoB,Animal in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,2.8294,1.8923,3.7751,Middle third,880.0,substitution_fairness_checks.csv,True
+,,,C,Fasting insulin,Refined or processed in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,6.533,4.1385,8.9826,Middle third,880.0,substitution_fairness_checks.csv,True
+,,,C,ApoB,Animal in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,3.098,2.1764,4.028,Highest third,880.0,substitution_fairness_checks.csv,True
+,,,C,Fasting insulin,Refined or processed in place of whole plant,,,,,,,,,,,,,,,,,,,,,,,,,6.3321,3.96,8.7583,Highest third,880.0,substitution_fairness_checks.csv,True

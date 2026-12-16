@@ -1,0 +1,15 @@
+analysis,outcome,n,spearman_rho,pearson_r,same_sign_groups,n_groups,q05_main,q05_sensitivity,q05_main_and_same_sign_q05_sens
+All 29 groups in one model (each vs cohort-average food mix),ApoB,2641,0.7847290640394087,0.8473457669719741,25,29,14,2,2
+All 29 groups in one model (each vs cohort-average food mix),Fasting insulin,2641,0.7625615763546796,0.8229840194178824,22,29,17,7,7
+All 29 groups in one model (each vs cohort-average food mix),CGM mean glucose,2641,0.7753694581280787,0.9165458736547762,22,29,15,8,7
+All 29 groups in one model (each vs cohort-average food mix),Triglycerides,2641,0.7896551724137929,0.856664352896132,23,29,14,1,1
+All 29 groups in one model (each vs cohort-average food mix),Lipoprotein axis,2641,0.7798029556650246,0.8439421110131441,25,29,14,2,2
+All 29 groups in one model (each vs cohort-average food mix),Insulin-TG axis,2641,0.7049261083743841,0.8385560388706093,23,29,16,5,5
+All 29 groups in one model (each vs cohort-average food mix),Glycemic axis,2641,0.7674876847290638,0.8424086933701997,28,29,14,5,4
+Highest logging tier only (one group at a time),ApoB,632,0.8753694581280785,0.9347292680496146,24,29,14,7,7
+Highest logging tier only (one group at a time),Fasting insulin,632,0.7674876847290638,0.8618090525951676,23,29,17,9,9
+Highest logging tier only (one group at a time),CGM mean glucose,632,0.9605911330049259,0.9378126026429974,25,29,15,9,7
+Highest logging tier only (one group at a time),Triglycerides,632,0.8704433497536944,0.9145874142763362,23,29,14,5,5
+Highest logging tier only (one group at a time),Lipoprotein axis,632,0.8660098522167486,0.9284659729694522,25,29,14,7,7
+Highest logging tier only (one group at a time),Insulin-TG axis,632,0.8881773399014776,0.8713901003209477,24,29,16,8,8
+Highest logging tier only (one group at a time),Glycemic axis,632,0.8157635467980293,0.8897403178150464,25,29,14,10,9

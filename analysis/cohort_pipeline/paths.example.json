@@ -1,0 +1,7 @@
+{
+  "LEVELS_DUCKDB": "../plc-paper1-cgm/data/levels.duckdb",
+  "PAPER1_REPO": "../plc-paper1-cgm",
+  "INPUTS_DIR": "./data/inputs",
+  "DUCKDB_MEMORY_LIMIT": "8GB",
+  "DUCKDB_THREADS": 4
+}

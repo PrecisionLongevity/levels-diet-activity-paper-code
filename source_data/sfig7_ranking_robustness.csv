@@ -1,0 +1,31 @@
+variant,marker,rho,n,n_primary,quantity,source,n_scores_compared
+No energy residualization,ApoB,1,2641,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+No energy residualization,LDL-C,1,586,586,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+No energy residualization,Triglycerides,0.997549,2641,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+No energy residualization,Fasting insulin,0.997549,2641,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+No energy residualization,CGM mean glucose,1,2641,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+No energy residualization,hsCRP,1,426,426,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+Servings ↔ energy share (5 scores),ApoB,1,2641,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,5
+Servings ↔ energy share (5 scores),LDL-C,0.9,586,586,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,5
+Servings ↔ energy share (5 scores),Triglycerides,1,2641,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,5
+Servings ↔ energy share (5 scores),Fasting insulin,1,2641,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,5
+Servings ↔ energy share (5 scores),CGM mean glucose,1,2641,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,5
+Servings ↔ energy share (5 scores),hsCRP,0.9,426,426,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,5
+≥28 logged days,ApoB,0.980392,1815,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+≥28 logged days,LDL-C,0.982843,424,586,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+≥28 logged days,Triglycerides,0.982843,1815,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+≥28 logged days,Fasting insulin,0.970588,1815,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+≥28 logged days,CGM mean glucose,0.992647,1815,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+≥28 logged days,hsCRP,0.992647,304,426,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+High logging tier,ApoB,0.97549,632,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+High logging tier,LDL-C,0.919118,165,586,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+High logging tier,Triglycerides,0.911765,632,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+High logging tier,Fasting insulin,0.960784,632,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+High logging tier,CGM mean glucose,0.943627,632,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+High logging tier,hsCRP,0.872549,118,426,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+Low logging tier,ApoB,0.970588,1239,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+Low logging tier,LDL-C,0.375,249,586,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+Low logging tier,Triglycerides,0.97549,1239,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+Low logging tier,Fasting insulin,0.941176,1239,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+Low logging tier,CGM mean glucose,0.982843,1239,2641,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17
+Low logging tier,hsCRP,0.901961,174,426,Spearman rho of 17-score ranking vs primary,diet_score_ranking_rho_S.csv 374aa078,17

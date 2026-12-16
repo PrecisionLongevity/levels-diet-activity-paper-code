@@ -1,0 +1,122 @@
+score,parameter,value,unit,source
+EDIP,proc_meat_serv,165.03,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,red_meat_serv,140.19,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,organ_meat_serv,144.61,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,fish_other_serv,252.45,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,veg_other_serv,136.14,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,rg_ozeq,81.21,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,ssb_can,156.85,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,lowen_bev_serv,94.77,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,tomato_serv,167.92,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,beer_serv,-136.99,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,wine_serv,-249.7,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,tea_cups,-42.25,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,coffee_cups,-83.18,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,veg_dyellow_serv,-165.37,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,veg_leafy_serv,-190.29,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,snacks_serv,-45.08,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,fruit_juice_6oz,-58.95,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIP,pizza_serv,-1175.21,weight per serving/d (x1000; total /1000),Tabung 2016 J Nutr 146:1560 Table 1 (PMC4958288)
+EDIH,red_meat_serv,0.25,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,lowen_bev_serv,0.053,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,cream_soup_serv,0.787,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,proc_meat_serv,0.199,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,margarine_serv,0.054,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,poultry_serv,0.183,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,butter_serv,0.094,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,fries_serv,0.581,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,fish_other_serv,0.172,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,ssb_can,0.104,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,tomato_serv,0.095,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,lowfat_dairy_serv,0.025,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,eggs_serv,0.124,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,wine_serv,-0.165,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,coffee_cups,-0.035,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,fruit_whole_serv,-0.029,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,highfat_dairy_serv,-0.046,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+EDIH,veg_leafy_serv,-0.055,weight per serving/d,Tabung 2016 Br J Nutr 116:1787 Table 1
+servings,veg_serv,veg_nonleafy:80; veg_leafy:50,grams per serving — servings: 1/2 cup non-leafy = 80 g; 1 cup raw leafy = 50 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,fruit_whole_serv,fruit:100,grams per serving — servings: 1 medium fruit / 1/2 cup berries = 100 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,fruit_juice_8oz,fruit_juice:226.8,grams per serving — 8 fl oz = 226.8 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,fruit_juice_6oz,fruit_juice:170.1,grams per serving — small glass 6 fl oz = 170.1 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,ssb_8oz,sugary_drinks:226.8,grams per serving — 8 fl oz = 226.8 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,ssb_can,sugary_drinks:354.9,grams per serving — 12 fl oz can = 354.9 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,nuts_serv,nuts_seeds:28.35,grams per serving — 1 oz = 28.35 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,legume_serv,legumes:90,grams per serving — 1/2 cup cooked = 90 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,red_meat_serv,red_meat:113.4,grams per serving — 4 oz = 113.4 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,proc_meat_serv,processed_meat:42.5,grams per serving — 1.5 oz = 42.5 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,organ_meat_serv,organ_meat:113.4,grams per serving — 4 oz = 113.4 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,poultry_serv,poultry:113.4,grams per serving — 4 oz = 113.4 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,fish_g,fish_seafood:1,grams per serving — grams,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,fish_oily_g,fish_oily:1,grams per serving — grams,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,fish_other_serv,fish_other:113.4,grams per serving — 4 oz = 113.4 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,eggs_serv,eggs:50,grams per serving — 1 egg = 50 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,lowfat_dairy_serv,dairy_lowfat:240,grams per serving — 8 oz milk / 1 cup yogurt = 240 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,highfat_dairy_serv,hf_cheese:28.35; hf_cream:15; hf_other:244,grams per serving — cheese 1 oz; cream/sour cream 1 Tbsp = 15 g; whole milk 8 oz = 244 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,veg_other_serv,veg_other_edip:80,grams per serving — 1/2 cup = 80 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,veg_dyellow_serv,veg_dark_yellow:100,grams per serving — 1/2 cup = 100 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,veg_leafy_serv,veg_leafy:50,grams per serving — 1 serving lettuce / 1/2 cup spinach = 50 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,tomato_serv,veg_tomatoes:120,grams per serving — 1 tomato / 1/2 cup sauce = 120 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,snacks_serv,snacks_edip:28.35,grams per serving — 1 oz = 28.35 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,pizza_serv,pizza:214,grams per serving — 2 slices = 214 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,fries_serv,potato_fries:113.4,grams per serving — 4 oz = 113.4 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,cream_soup_serv,cream_soup:245,grams per serving — 1 cup = 245 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,margarine_serv,margarine:5,grams per serving — 1 pat = 5 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,butter_serv,butter_only:5,grams per serving — 1 pat = 5 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,beer_serv,alc_beer:340.2,grams per serving — 12 fl oz = 340.2 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,wine_serv,alc_wine:113.4,grams per serving — 4 fl oz = 113.4 g,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,wg_kcal,whole_grains:1,kcal per unit — kcal from whole-grain foods,serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,wg_ozeq,whole_grains:100,kcal per unit — oz-eq = 100 kcal (energy-based),serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,rg_ozeq,refined_grains:100,kcal per unit — oz-eq = 100 kcal (energy-based),serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,coffee_cups,coffee:1,count of logs — logs (1 log = 1 cup),serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,tea_cups,tea_nonherbal:1,count of logs — logs (1 log = 1 cup),serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+servings,lowen_bev_serv,low_energy_bev:1,count of logs — logs (1 log = 1 can/glass),serving definitions in Chiuve 2012 / Tabung 2016 footnotes / USDA household measures (assumption where no grams given)
+HEI-2020,total_fruit,0.8,max-score standard per 1000 kcal; max 5 pts,Krebs-Smith 2018 J Acad Nutr Diet 118:1591 (HEI-2015 standards); Shams-White 2023 J Acad Nutr Diet 123:1280 (HEI-2020 keeps HEI-2015 standards)
+HEI-2020,whole_fruit,0.4,max-score standard per 1000 kcal; max 5 pts,Krebs-Smith 2018 J Acad Nutr Diet 118:1591 (HEI-2015 standards); Shams-White 2023 J Acad Nutr Diet 123:1280 (HEI-2020 keeps HEI-2015 standards)
+HEI-2020,total_veg,1.1,max-score standard per 1000 kcal; max 5 pts,Krebs-Smith 2018 J Acad Nutr Diet 118:1591 (HEI-2015 standards); Shams-White 2023 J Acad Nutr Diet 123:1280 (HEI-2020 keeps HEI-2015 standards)
+HEI-2020,greens_beans,0.2,max-score standard per 1000 kcal; max 5 pts,Krebs-Smith 2018 J Acad Nutr Diet 118:1591 (HEI-2015 standards); Shams-White 2023 J Acad Nutr Diet 123:1280 (HEI-2020 keeps HEI-2015 standards)
+HEI-2020,whole_grains,1.5,max-score standard per 1000 kcal; max 10 pts,Krebs-Smith 2018 J Acad Nutr Diet 118:1591 (HEI-2015 standards); Shams-White 2023 J Acad Nutr Diet 123:1280 (HEI-2020 keeps HEI-2015 standards)
+HEI-2020,dairy,1.3,max-score standard per 1000 kcal; max 10 pts,Krebs-Smith 2018 J Acad Nutr Diet 118:1591 (HEI-2015 standards); Shams-White 2023 J Acad Nutr Diet 123:1280 (HEI-2020 keeps HEI-2015 standards)
+HEI-2020,total_protein,2.5,max-score standard per 1000 kcal; max 5 pts,Krebs-Smith 2018 J Acad Nutr Diet 118:1591 (HEI-2015 standards); Shams-White 2023 J Acad Nutr Diet 123:1280 (HEI-2020 keeps HEI-2015 standards)
+HEI-2020,seafood_plant,0.8,max-score standard per 1000 kcal; max 5 pts,Krebs-Smith 2018 J Acad Nutr Diet 118:1591 (HEI-2015 standards); Shams-White 2023 J Acad Nutr Diet 123:1280 (HEI-2020 keeps HEI-2015 standards)
+HEI-2020 units,total_fruit,fruit:150; fruit_juice:248,grams per cup-eq or oz-eq,USDA DGA/MyPlate equivalents (assumption)
+HEI-2020 units,whole_fruit,fruit:150,grams per cup-eq or oz-eq,USDA DGA/MyPlate equivalents (assumption)
+HEI-2020 units,total_veg,veg_nonleafy:160; veg_leafy:100; legumes:172,grams per cup-eq or oz-eq,USDA DGA/MyPlate equivalents (assumption)
+HEI-2020 units,greens_beans,dg_leafy:100; dg_nonleafy:160; legumes:172,grams per cup-eq or oz-eq,USDA DGA/MyPlate equivalents (assumption)
+HEI-2020 units,dairy,dairy_lowfat:245; hf_cheese:42.5; hf_other:245; soy_milk:245,grams per cup-eq or oz-eq,USDA DGA/MyPlate equivalents (assumption)
+HEI-2020 units,total_protein,red_meat:28.35; processed_meat:28.35; poultry:28.35; fish_seafood:28.35; eggs:50; nuts_seeds:14.2; legumes:43,grams per cup-eq or oz-eq,USDA DGA/MyPlate equivalents (assumption)
+HEI-2020 units,seafood_plant,fish_seafood:28.35; nuts_seeds:14.2; legumes:43,grams per cup-eq or oz-eq,USDA DGA/MyPlate equivalents (assumption)
+density,fruit,1.7857,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,veg_std,2.3448,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,veg_leafy,1.3333,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,veg_nonleafy,2.6,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,nuts_seeds,0.1727,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,legumes,0.8475,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,red_meat,0.4545,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,processed_meat,0.32,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,poultry,0.6182,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,fish_seafood,0.6944,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,fish_oily,0.55,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,fish_other,0.8333,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,eggs,0.6667,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,dairy_lowfat,1.2185,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,hf_cheese,0.2625,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,hf_cream,0.68,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,hf_other,1.3077,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,sugary_drinks,2.4242,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,fruit_juice,2.2143,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,potato_fries,0.5305,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,pizza,0.431,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,snacks_edip,0.2267,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,veg_tomatoes,3.525,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,veg_dark_yellow,2.4,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,veg_other_edip,2.5,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,dg_leafy,1.5351,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,dg_nonleafy,2.8364,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,alc_beer,2.3268,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,alc_wine,1.184,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,margarine,0.2606,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,cream_soup,1.1449,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,butter_only,0.1395,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,organ_meat,0.5882,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
+density,soy_milk,2.4044,"g per kcal (cohort median, single-group fully mass-covered logs; fallback all logs)",computed
